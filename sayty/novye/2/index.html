@@ -145,6 +145,37 @@ h2{font-size:clamp(32px,4.4vw,60px)}
 .mbar{position:fixed;z-index:30;left:0;right:0;bottom:0;display:none;align-items:center;justify-content:space-between;gap:12px;background:#fff;border-top:1px solid var(--line);padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));transform:translateY(100%);transition:transform .3s}
 .mbar.on{transform:none}.mbar span{font-size:14px;color:var(--mut);line-height:1.3}.mbar b{font-size:20px;color:var(--ink)}.mbar s{margin-left:8px}
 .mbar .btn{min-height:48px}
+
+/* почему дешевле */
+.chp{padding-bottom:clamp(56px,7vw,96px)}
+.chh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 64px;align-items:end}.chh .lead{margin-top:0}
+.chg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin-top:clamp(36px,4vw,56px)}
+.cmp{background:var(--acc);color:#fff;border-radius:32px;padding:clamp(24px,3vw,40px);display:flex;flex-direction:column;gap:18px}
+.cmp-top{display:flex;gap:16px;align-items:center}.cmp-top img{width:76px;height:76px;border-radius:18px;object-fit:cover;transition:opacity .3s}
+.cmp-top small{color:#c3cde4;font-size:14px}.cmp-top b{display:block;font-size:clamp(22px,2vw,28px);transition:opacity .3s}
+.cmp.sw .cmp-top img,.cmp.sw .cmp-top b{opacity:0}
+.bar{display:grid;grid-template-columns:90px minmax(0,1fr) 120px;gap:14px;align-items:center;font-size:15px;color:#c3cde4}
+.bar i{display:block;height:34px;border-radius:10px;background:rgba(255,255,255,.08);overflow:hidden}
+.bar em{display:block;height:100%;border-radius:10px;width:0;transition:width .9s cubic-bezier(.2,.8,.2,1)}
+.bar.oz em{background:#e9dcc3;width:100%}.bar.me em{background:#fff}
+.bar b{font-size:22px;color:#fff;text-align:right;white-space:nowrap}.bar.oz b{color:#e9dcc3;text-decoration:line-through;text-decoration-thickness:2px}
+.cmp-sv{font-size:18px;color:#c3cde4;border-top:1px solid #2a4687;padding-top:18px}.cmp-sv b{font-size:clamp(34px,3.4vw,48px);color:#fff;display:block;letter-spacing:-.03em;line-height:1.1}
+.cmp-dots{display:flex;gap:6px}.cmp-dots i{width:22px;height:4px;border-radius:4px;background:#2a4687;transition:background .3s}.cmp-dots i.on{background:#fff}
+.spl{background:var(--sand);border-radius:32px;padding:clamp(24px,3vw,40px)}
+.spl h3{font-size:clamp(22px,2vw,28px);font-weight:600}
+.stk{display:flex;margin-top:20px;border-radius:14px;overflow:hidden;font-size:14px;line-height:1.3}
+.stk span{padding:14px 14px 16px}.stk b{display:block;font-size:22px;letter-spacing:-.02em}
+.stk .a{flex:699;background:var(--acc);color:#c3cde4}.stk .a b{color:#fff}
+.stk .b{flex:216;background:#d9c7a5;color:#5a4a2e;animation:pl 2.4s ease-in-out infinite}.stk .b b{color:#3b2f17}
+@keyframes pl{50%{filter:brightness(1.08)}}
+.spl p{margin-top:14px;color:var(--mut);font-size:16px}
+.same{list-style:none;display:grid;gap:10px;margin-top:20px}.same li{display:flex;gap:10px;align-items:flex-start;font-size:16px}.same .ic{color:var(--acc);margin-top:2px}
+.yr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:20px}
+.yr div{border-radius:24px;box-shadow:inset 0 0 0 1.5px var(--line);padding:20px 22px}
+.yr small{color:var(--mut);font-size:14.5px}.yr b{display:block;font-size:clamp(26px,2.4vw,34px);letter-spacing:-.03em;margin-top:2px}.yr span{color:var(--mut);font-size:14.5px}
+.yr .yb{background:var(--acc);box-shadow:none;color:#fff}.yr .yb small,.yr .yb span{color:#c3cde4}
+@media (max-width:980px){.chh,.chg{grid-template-columns:minmax(0,1fr)}.yr{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.bar{grid-template-columns:70px minmax(0,1fr) 90px;gap:10px}.bar b{font-size:18px}.stk{flex-direction:column}.stk span{flex:none}.yr div{padding:16px}}
 @media (max-width:1080px){.hdr nav{display:none}.hdr .btn{margin-left:auto}}
 @media (max-width:980px){
  .why,.sg,.dl,.fq,.how .top2{grid-template-columns:minmax(0,1fr)}
@@ -179,7 +210,7 @@ h2{font-size:clamp(32px,4.4vw,60px)}
 .ph-scr{container-type:inline-size;position:relative;aspect-ratio:9/19;border-radius:39px;overflow:hidden;background:#f5f7fa;color:#0b1b3f;font-family:"Onest",system-ui,sans-serif}
 .sb{display:flex;justify-content:space-between;padding:3.4cqw 8cqw 0;font-size:3.6cqw;font-weight:700;position:relative;z-index:3}
 .sbi{display:flex;gap:1cqw;align-items:end}.sbi i{width:1.2cqw;background:#0b1b3f;border-radius:1px}.sbi i:nth-child(1){height:1.6cqw}.sbi i:nth-child(2){height:2.4cqw}.sbi i:nth-child(3){height:3.2cqw}
-.k{position:absolute;inset:9cqw 0 0;padding:3cqw 5cqw 6cqw;display:flex;flex-direction:column;gap:2.6cqw;opacity:0;transform:translateX(6%);transition:opacity .45s,transform .45s;pointer-events:none}
+.k{position:absolute;inset:9cqw 0 0;padding:3cqw 5cqw 6cqw;display:flex;flex-direction:column;gap:2.6cqw;opacity:0;transform:translateX(6%);transition:opacity .3s,transform .3s;pointer-events:none}
 .k.on{opacity:1;transform:none}.k.out{transform:translateX(-6%)}
 .ah{display:flex;justify-content:space-between;align-items:center}.ah b{font-size:6cqw}.ah span{font-size:3.4cqw;color:#5d6b88;font-weight:600}
 .sub{font-size:3.4cqw;color:#5d6b88;margin-top:-1.6cqw}
@@ -229,13 +260,13 @@ h2{font-size:clamp(32px,4.4vw,60px)}
 .oc img,.ph0{width:15cqw;height:15cqw;border-radius:3cqw;object-fit:cover;background:#e8edf5}
 .oc b{display:block;font-size:3.7cqw}.oc small{display:block;font-size:3cqw;color:#5d6b88}.oc .st{color:#005bff;font-weight:700}
 .oc.dim{box-shadow:none;opacity:.45}.oc.dim b,.oc.dim small{background:#e8edf5;border-radius:2cqw;width:70%}.oc.dim small{width:45%;margin-top:2cqw}
-.trk{height:1.8cqw;border-radius:9px;background:#e3e8f0;overflow:hidden}.trk i{display:block;height:100%;width:8%;background:#005bff;border-radius:9px;transition:width 1.6s ease-in-out}
+.trk{height:1.8cqw;border-radius:9px;background:#e3e8f0;overflow:hidden}.trk i{display:block;height:100%;width:8%;background:#005bff;border-radius:9px;transition:width .8s ease-in-out}
 .tl{display:flex;justify-content:space-between;font-size:2.8cqw;color:#5d6b88;margin-top:-1.2cqw}
 .ph8{border-radius:5cqw;overflow:hidden;height:62cqw}.ph8 img{width:100%;height:100%;object-fit:cover}
 .rd{display:flex;gap:2.6cqw;align-items:center}.rd .ck{width:9cqw;height:9cqw;box-shadow:0 0 0 2cqw #dcf4e8}.rd .ck .ic{width:4.4cqw;height:4.4cqw}.rd b{font-size:5.4cqw}
 .code{background:#fff;border-radius:5cqw;padding:3.6cqw;text-align:center}.code small{display:block;font-size:3.2cqw;color:#5d6b88}.code b{display:block;font-size:11cqw;letter-spacing:.12em}
 .hr{font-size:3cqw;color:#5d6b88;text-align:center}
-.fg{position:absolute;z-index:9;left:0;top:0;width:11cqw;height:11cqw;border-radius:50%;background:rgba(11,27,63,.18);box-shadow:0 0 0 1.2cqw rgba(11,27,63,.08);transform:translate(-50%,-50%) scale(1);transition:left .6s cubic-bezier(.4,0,.2,1),top .6s cubic-bezier(.4,0,.2,1),transform .15s,opacity .3s;opacity:0;pointer-events:none}
+.fg{position:absolute;z-index:9;left:0;top:0;width:11cqw;height:11cqw;border-radius:50%;background:rgba(11,27,63,.18);box-shadow:0 0 0 1.2cqw rgba(11,27,63,.08);transform:translate(-50%,-50%) scale(1);transition:left .32s cubic-bezier(.4,0,.2,1),top .32s cubic-bezier(.4,0,.2,1),transform .15s,opacity .3s;opacity:0;pointer-events:none}
 .fg.on{opacity:1}.fg.tap{transform:translate(-50%,-50%) scale(.7);background:rgba(11,27,63,.3)}
 /* текст рядом */
 .cnt{font-size:15px;font-weight:700;color:var(--acc)}
@@ -254,17 +285,34 @@ h2{font-size:clamp(32px,4.4vw,60px)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition:none!important}}
 </style></head><body id="top">
 <header class="hdr"><div class="wrap"><a class="logo" href="#top" aria-label="Шуршу, на главную"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#0a2a6e"/><circle cx="11" cy="19" r="3.2" fill="#fff"/><circle cx="18.5" cy="21.5" r="2.4" fill="#e9dcc3"/><circle cx="20" cy="13.5" r="3.6" fill="#fff"/><circle cx="12.5" cy="11" r="1.7" fill="#e9dcc3"/></svg>Шуршу</a>
-<nav aria-label="Разделы"><a href="#zakaz">Как заказать</a><a href="#ceny">Цены</a><a href="#pesok">О песке</a><a href="#dostavka">Доставка</a><a href="#voprosy">Вопросы</a></nav>
+<nav aria-label="Разделы"><a href="#deshevle">Почему дешевле</a><a href="#zakaz">Как заказать</a><a href="#ceny">Цены</a><a href="#pesok">О песке</a><a href="#dostavka">Доставка</a><a href="#voprosy">Вопросы</a></nav>
 <a class="btn" href="zakaz.html?p=8">Купить</a></div></header>
 <main>
 <section class="hero"><img src="img/bath.jpg" alt="Шиншилла купается в песке «Шуршу», рядом бутылка песка" width="1536" height="1024" fetchpriority="high">
 <div class="wrap"><div class="hx">
 <h1>Песок для купания грызунов</h1>
-<p class="lead">«Шуршу» для шиншилл, дегу, хомяков и песчанок. Тот же песок, что на Ozon, но дешевле: здесь нет комиссии площадки. Заказ и оплата на сайте, привозит Ozon.</p>
+<p class="lead">«Шуршу» для шиншилл, дегу, хомяков и песчанок. Тот же песок, что на Ozon, но до 216 ₽ дешевле: на сайте нет комиссии площадки. Заказ и оплата здесь, привозит Ozon.</p>
 <div class="cost"><b>699 ₽</b><small>за 8 кг</small><s>на Ozon ~915 ₽</s><em>−216 ₽</em></div>
-<div class="hb"><a class="btn" href="zakaz.html?p=8">Купить 8 кг за 699 ₽ <svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a class="btn ln" href="#zakaz">Как заказать</a></div>
+<div class="hb"><a class="btn" href="zakaz.html?p=8">Купить 8 кг за 699 ₽ <svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a class="btn ln" href="#deshevle">Почему дешевле</a></div>
 <ul class="trust"><li><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg>Доставка в пункт Ozon в цене</li><li><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="5" rx="2"/><path d="M2 10h20"/></svg>СБП или карта</li><li><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg>Возврат 7 дней</li></ul>
 </div></div></section>
+
+<section class="sec chp" id="deshevle"><div class="wrap">
+<div class="chh"><h2>Почему на сайте дешевле, чем на Ozon</h2>
+<p class="lead">Это один и тот же песок «Шуршу». Мы сами продаём его на Ozon, и там в цену входят комиссия площадки и реклама внутри Ozon. На сайте вы покупаете у нас напрямую, и эта разница остаётся у вас.</p></div>
+<div class="chg">
+<div class="cmp" id="cmp" aria-live="off"><div class="cmp-top"><img id="cmpi" src="img/p8.jpg" alt="" width="1024" height="1024"><div><small>Сравниваем</small><b id="cmpn">Песок 8 кг</b></div></div>
+<div class="bar oz"><span>На Ozon</span><i><em></em></i><b id="cmpo">~915 ₽</b></div>
+<div class="bar me"><span>На сайте</span><i><em id="cmpw"></em></i><b id="cmpm">699 ₽</b></div>
+<div class="cmp-sv">Вы экономите <b id="cmps">216 ₽</b></div>
+<div class="cmp-dots"><i class="on"></i><i></i><i></i></div></div>
+<div class="spl"><h3>Куда уходят 915 ₽ на Ozon</h3>
+<div class="stk"><span class="a"><b>699 ₽</b>песок и доставка в пункт выдачи</span><span class="b"><b>216 ₽</b>комиссия и реклама Ozon</span></div>
+<p>На сайте вы платите только первую часть. Песок, упаковка и доставка те же.</p>
+<ul class="same"><li><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Тот же песок и та же бутылка</li><li><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Тот же склад, отправляем в течение дня</li><li><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Привозит Ozon, заказ виден в приложении Ozon</li><li><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>Цена на сайте не скачет: 699 ₽ до 31 марта 2027</li></ul></div>
+</div>
+<div class="yr"><div><small>3,2 кг</small><b>до 101 ₽</b><span>389 ₽ вместо ~440–490</span></div><div><small>8 кг</small><b>до 216 ₽</b><span>699 ₽ вместо ~820–915</span></div><div><small>2 × 8 кг</small><b>до 481 ₽</b><span>1 349 ₽ вместо ~1 650–1 830</span></div><div class="yb"><small>За год шиншилле</small><b>до 1 296 ₽</b><span>около 6 упаковок по 8 кг</span></div></div>
+</div></section>
 
 <section class="sec how" id="zakaz"><div class="wrap">
 <div class="top2"><h2>Заказ за пару минут. Смотрите, как это выглядит</h2>
@@ -308,22 +356,6 @@ h2{font-size:clamp(32px,4.4vw,60px)}
 <div class="howcta"><a class="btn" href="zakaz.html?p=8">Оформить заказ <svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><p><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Хотите спросить сначала? Напишите в MAX <span class="fill">ссылка</span> или позвоните <span class="fill">+7 (900) 000-00-00</span></p></div>
 </div></section>
 
-<section class="sec" id="pochemu"><div class="wrap why">
-<div><h2>Тот же песок. Без комиссии площадки</h2>
-<p class="lead">Мы сами продаём «Шуршу» на Ozon. На сайте вы покупаете у нас напрямую, поэтому платите меньше.</p>
-<ul><li><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 5 5 19"/><circle cx="6.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></svg><span><b>Без комиссии</b>На Ozon она входит в цену, здесь её нет.</span></li>
-<li><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m17 2 4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="m7 22-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></svg><span><b>Тот же склад и упаковка</b>Отправляем те же бутылки, что и на Ozon.</span></li>
-<li><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg><span><b>Цена не скачет</b>8 кг за 699 ₽ до 31 марта 2027.</span></li></ul></div>
-<div class="chart"><h3>Цена за 8 кг</h3><p>На Ozon цена меняется от дня ко дню. Здесь одна.</p>
-<svg viewBox="0 0 600 220" role="img" aria-label="Схема: на Ozon цена за 8 кг колеблется около 820–915 ₽, на сайте ровно 699 ₽">
-<path d="M20 30 H580 M20 100 H580" stroke="#2a4687" stroke-width="1" stroke-dasharray="4 6"/>
-<path class="wv" d="M20 70 C60 40 90 96 130 64 S200 30 240 58 S310 98 350 52 S420 34 460 74 S530 46 580 60"/>
-<text class="lb" x="20" y="20">на Ozon ~820–915 ₽</text>
-<path class="fl" style="--L:640" d="M20 170 H580"/><circle class="dot" cx="580" cy="170" r="7"/>
-<text class="lb w" x="20" y="210">здесь 699 ₽</text>
-</svg>
-<div class="gap"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Разница до</span><b>216 ₽</b><span>за 8 кг</span></div></div>
-</div></section>
 
 <section class="sec" id="ceny" style="padding-top:0"><div class="wrap">
 <h2>Цены</h2><p class="lead">Доставка до пункта выдачи Ozon уже в цене. Курьер до двери по тарифу Ozon.</p>
@@ -362,7 +394,7 @@ h2{font-size:clamp(32px,4.4vw,60px)}
 </main>
 <footer class="foot"><div class="wrap"><div class="fgr">
 <div><a class="logo" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#0a2a6e"/><circle cx="11" cy="19" r="3.2" fill="#fff"/><circle cx="18.5" cy="21.5" r="2.4" fill="#e9dcc3"/><circle cx="20" cy="13.5" r="3.6" fill="#fff"/><circle cx="12.5" cy="11" r="1.7" fill="#e9dcc3"/></svg>Шуршу</a><p>Кварцевый песок для купания шиншилл, дегу, хомяков и песчанок. Продаём сами, привозит Ozon.</p></div>
-<nav aria-label="Разделы сайта"><a href="#zakaz">Как заказать</a><a href="#ceny">Цены</a><a href="#pesok">О песке</a><a href="#dostavka">Доставка</a><a href="#voprosy">Вопросы</a></nav>
+<nav aria-label="Разделы сайта"><a href="#deshevle">Почему дешевле</a><a href="#zakaz">Как заказать</a><a href="#ceny">Цены</a><a href="#pesok">О песке</a><a href="#dostavka">Доставка</a><a href="#voprosy">Вопросы</a></nav>
 <nav class=""><a href="doc.html#oferta">Условия заказа</a><a href="doc.html#vozvrat">Возврат</a><a href="doc.html#privacy">Конфиденциальность</a><a href="doc.html#rules">Правила сайта</a></nav></div>
 <div class="lg"><span>© 2026 Шуршу. <span class="fill">ИП Фамилия И. О., ИНН ____________</span></span><span>Ozon является товарным знаком своего владельца. Доставку выполняет Ozon.</span></div></div></footer>
 <div class="mbar" id="mbar"><span>Песок 8 кг<br><b>699 ₽</b><s>~915 ₽</s></span><a class="btn" href="zakaz.html?p=8">Купить</a></div>
@@ -381,7 +413,7 @@ document.querySelectorAll('[data-city]').forEach(inp=>{const o=document.getEleme
 (()=>{const od=document.getElementById('od');if(!od)return;
 const S=JSON.parse(od.dataset.steps),scr=od.querySelector('.ph-scr'),ks=[...od.querySelectorAll('.k')],fg=od.querySelector('#fg'),segs=[...od.querySelectorAll('.seg i')],btns=[...od.querySelectorAll('.sl button')];
 const $=id=>od.querySelector('#'+id);let run=0,cur=0;const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const sleep=(ms,r)=>new Promise((res,rej)=>setTimeout(()=>r===run?res():rej('x'),ms));
+const SP=.5;const sleep=(ms,r)=>new Promise((res,rej)=>setTimeout(()=>r===run?res():rej('x'),ms*SP));
 const pos=el=>{const a=scr.getBoundingClientRect(),b=el.getBoundingClientRect();return[b.left-a.left+b.width/2,b.top-a.top+b.height/2]};
 async function tap(el,r){const [x,y]=pos(el);fg.style.left=x+'px';fg.style.top=y+'px';fg.classList.add('on');await sleep(700,r);fg.classList.add('tap');el.classList.add('tap');await sleep(180,r);fg.classList.remove('tap');el.classList.remove('tap');await sleep(150,r)}
 async function type(el,t,r,sp=55){el.classList.add('act');el.textContent='';for(const c of t){el.textContent+=c;await sleep(sp,r)}el.classList.remove('act')}
@@ -420,5 +452,11 @@ function seek(k){run++;reset();// мгновенно доводим состоя
  playFrom(k)}
 async function playFrom(k){const r=++run;let first=true;try{for(let j=k;;j=(j+1)%steps.length){if(j===0&&!first){reset();await sleep(50,r)}first=false;fg.classList.remove('on');scene(j);text(j);await steps[j](r)}}catch(e){}}
 btns.forEach(b=>b.addEventListener('click',()=>seek(+b.dataset.k)));
-if(rm){scene(1);text(1);return}playFrom(0)})();</script>
+if(rm){scene(1);text(1);return}playFrom(0)})();
+(()=>{const c=document.getElementById('cmp');if(!c)return;const D=[['img/p8.jpg','Песок 8 кг','~915 ₽','699 ₽',699/915,216],['img/p32.jpg','Бутылка 3,2 кг','~490 ₽','389 ₽',389/490,101],['img/pset.jpg','Набор 2 × 8 кг','~1 830 ₽','1 349 ₽',1349/1830,481]];
+const $=i=>document.getElementById(i),dots=[...c.querySelectorAll('.cmp-dots i')];let k=0;
+function show(){const d=D[k];c.classList.add('sw');$('cmpw').style.width='0';setTimeout(()=>{$('cmpi').src=d[0];$('cmpn').textContent=d[1];$('cmpo').textContent=d[2];$('cmpm').textContent=d[3];c.classList.remove('sw');
+dots.forEach((x,j)=>x.classList.toggle('on',j===k));setTimeout(()=>{$('cmpw').style.width=(d[4]*100)+'%'},150);const t0=performance.now();const f=t=>{const p=Math.min(1,(t-t0)/900);$('cmps').textContent=Math.round(d[5]*p)+' ₽';if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)},300)}
+show();setInterval(()=>{k=(k+1)%D.length;show()},3800)})();
+</script>
 </body></html>
