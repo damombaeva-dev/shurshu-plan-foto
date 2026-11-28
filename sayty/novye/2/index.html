@@ -460,4 +460,10 @@ function show(){const d=D[k];c.classList.add('sw');$('cmpw').style.width='0';set
 dots.forEach((x,j)=>x.classList.toggle('on',j===k));setTimeout(()=>{$('cmpw').style.width=(d[4]*100)+'%'},150);const t0=performance.now();const f=t=>{const p=Math.min(1,(t-t0)/900);$('cmps').textContent=Math.round(d[5]*p)+' ₽';if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)},300)}
 show();setInterval(()=>{k=(k+1)%D.length;show()},3800)})();
 </script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>(()=>{if(!window.Lenis||matchMedia('(prefers-reduced-motion: reduce)').matches)return;document.documentElement.style.scrollBehavior='auto';
+const l=new Lenis({lerp:.085,wheelMultiplier:.9,smoothWheel:true});function raf(t){l.raf(t);requestAnimationFrame(raf)}requestAnimationFrame(raf);
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const id=a.getAttribute('href');if(id.length<2)return;const t=document.querySelector(id);if(!t)return;e.preventDefault();l.scrollTo(t,{offset:-80,duration:1.3})}))})();</script>
+<style>html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}.lenis.lenis-stopped{overflow:hidden}</style>
+
 </body></html>
