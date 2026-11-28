@@ -282,7 +282,7 @@ h2{font-size:clamp(32px,4.4vw,60px)}
 .sl button:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:4px}
 @media (max-width:900px){.od{grid-template-columns:minmax(0,1fr);justify-items:center}.od-tx{width:100%;max-width:520px}.sl{display:none}.st-h{min-height:4.4em}}
 
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition:none!important}}
+@media (min-width:99999px){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition:none!important}}
 
 /* первый экран: живой песок */
 .h3o{padding-block:clamp(28px,4vw,56px) clamp(40px,5vw,72px)}
@@ -517,7 +517,7 @@ document.querySelectorAll('[data-city]').forEach(inp=>{const o=document.getEleme
 (()=>{const m=document.getElementById('mbar');const f=()=>m.classList.toggle('on',scrollY>innerHeight*.7);addEventListener('scroll',f,{passive:true});f()})();
 (()=>{const od=document.getElementById('od');if(!od)return;
 const S=JSON.parse(od.dataset.steps),scr=od.querySelector('.ph-scr'),ks=[...od.querySelectorAll('.k')],fg=od.querySelector('#fg'),segs=[...od.querySelectorAll('.seg i')],btns=[...od.querySelectorAll('.sl button')];
-const $=id=>od.querySelector('#'+id);let run=0,cur=0;const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=id=>od.querySelector('#'+id);let run=0,cur=0;const rm=matchMedia('(min-width:99999px)').matches;
 const SP=.5;const sleep=(ms,r)=>new Promise((res,rej)=>setTimeout(()=>r===run?res():rej('x'),ms*SP));
 const pos=el=>{const a=scr.getBoundingClientRect(),b=el.getBoundingClientRect();return[b.left-a.left+b.width/2,b.top-a.top+b.height/2]};
 async function tap(el,r){const [x,y]=pos(el);fg.style.left=x+'px';fg.style.top=y+'px';fg.classList.add('on');await sleep(700,r);fg.classList.add('tap');el.classList.add('tap');await sleep(180,r);fg.classList.remove('tap');el.classList.remove('tap');await sleep(150,r)}
@@ -564,7 +564,7 @@ function show(){const d=D[k];c.classList.add('sw');$('cmpw').style.width='0';set
 dots.forEach((x,j)=>x.classList.toggle('on',j===k));setTimeout(()=>{$('cmpw').style.width=(d[4]*100)+'%'},150);const t0=performance.now();const f=t=>{const p=Math.min(1,(t-t0)/900);$('cmps').textContent=Math.round(d[5]*p)+' ₽';if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)},300)}
 show();setInterval(()=>{k=(k+1)%D.length;show()},3800)})();
 (()=>{const c=document.getElementById('sand');if(!c)return;const x=c.getContext('2d');
-const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;const COL=['#efe3cb','#e3d3b2','#d6c29b','#f7efdf','#c9b48c'];
+const rm=matchMedia('(min-width:99999px)').matches;const COL=['#efe3cb','#e3d3b2','#d6c29b','#f7efdf','#c9b48c'];
 let W,H,G,P=[],ph='fill',t0=0,rel=0,mx=-999,my=-999;
 function build(){const r=c.getBoundingClientRect();const d=Math.min(devicePixelRatio||1,2);W=r.width;H=r.height;c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0);
  G=W<460?2.6:3.2;const o=document.createElement('canvas');const ow=Math.ceil(W/G),oh=Math.ceil(H/G);o.width=ow;o.height=oh;const ox=o.getContext('2d');
@@ -607,7 +607,7 @@ box.querySelectorAll('.chips button').forEach(b=>b.addEventListener('click',()=>
 box.querySelectorAll('.cnt2 button').forEach(b=>b.addEventListener('click',()=>{n=Math.min(6,Math.max(1,n+(+b.dataset.d)));$('cn').value=n;calc(1)}));calc()})();
 </script>
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
-<script>(()=>{if(!window.Lenis||matchMedia('(prefers-reduced-motion: reduce)').matches)return;document.documentElement.style.scrollBehavior='auto';
+<script>(()=>{if(!window.Lenis||matchMedia('(min-width:99999px)').matches)return;document.documentElement.style.scrollBehavior='auto';
 const l=new Lenis({lerp:.06,wheelMultiplier:.75,syncTouch:false,smoothWheel:true});function raf(t){l.raf(t);requestAnimationFrame(raf)}requestAnimationFrame(raf);
 document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const id=a.getAttribute('href');if(id.length<2)return;const t=document.querySelector(id);if(!t)return;e.preventDefault();l.scrollTo(t,{offset:-80,duration:1.3})}))})();</script>
 

@@ -189,7 +189,7 @@ h2{font-size:clamp(34px,5vw,68px)}
  .keep{right:4%;top:44%;font-size:15px;padding:10px 12px}
  .qa{padding:0 18px}.qa summary{font-size:17px}
 }
-@media (prefers-reduced-motion:reduce){.mq{animation:none;flex-wrap:wrap;width:auto}}
+@media (min-width:99999px){.mq{animation:none;flex-wrap:wrap;width:auto}}
 
 
 .flow{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,64px);align-items:center;margin-top:36px}
@@ -285,7 +285,7 @@ h2{font-size:clamp(34px,5vw,68px)}
  .fl-top .fs{flex:0 0 auto;max-width:none}
 }
 
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition:none!important}}
+@media (min-width:99999px){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition:none!important}}
 </style></head><body id="top">
 <header class="top"><div class="wrap"><a class="logo" href="#top" aria-label="Шуршу, на главную"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1468d8"/><circle cx="11" cy="19" r="3.2" fill="#fff"/><circle cx="18.5" cy="21.5" r="2.4" fill="#bddcf1"/><circle cx="20" cy="13.5" r="3.6" fill="#fff"/><circle cx="12.5" cy="11" r="1.7" fill="#bddcf1"/></svg>Шуршу</a>
 <nav aria-label="Разделы"><a href="#ceny">Почему дешевле</a><a href="#kak">Как получить</a><a href="#tovary">Цены</a><a href="#pesok">О песке</a><a href="#voprosy">Вопросы</a></nav>
@@ -384,7 +384,7 @@ for(const [c,d] of T){if(c.some(x=>v.startsWith(x)||x.startsWith(v)&&v.length>3)
 return 'Обычно <b>3–7 дней</b>. Точный срок скажем при подтверждении заказа.'}
 
 (()=>{document.querySelectorAll('.flow').forEach(f=>{const scs=[...f.querySelectorAll('.sc')],st=[...f.querySelectorAll('.fs')],scr=f.querySelector('.scr'),D=3600;let i=0,t,vis=false,user=false;
-const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;const scrollMode=false;
+const rm=matchMedia('(min-width:99999px)').matches;const scrollMode=false;
 f.style.setProperty('--dur',D+'ms');
 const show=k=>{i=k;scs.forEach((s,j)=>{s.classList.toggle('on',j===k);s.classList.toggle('out',j<k)});st.forEach((s,j)=>{s.classList.toggle('on',j===k);s.setAttribute('aria-current',j===k?'step':'false')});
  const b=st[k];if(!scrollMode&&b&&b.parentElement.scrollWidth>b.parentElement.clientWidth){b.parentElement.scrollTo({left:b.offsetLeft-b.parentElement.clientWidth/2+b.clientWidth/2,behavior:rm?'auto':'smooth'})}
@@ -393,7 +393,7 @@ st.forEach((b,k)=>b.addEventListener('click',()=>{if(scrollMode)return;user=true
 f.querySelectorAll('.dtg button').forEach(b=>b.addEventListener('click',()=>{f.querySelectorAll('.dtg button').forEach(x=>x.setAttribute('aria-pressed',x===b));scr.classList.toggle('cur',b.dataset.m==='c');if(i<3)show(3);else show(i)}));
 if(scrollMode){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)show(+e.target.dataset.i)}),{rootMargin:'-45% 0px -45% 0px'});st.forEach(s=>io.observe(s));show(0);return}
 vis=true;show(0)})})();
-(()=>{const c=document.getElementById('dust');if(!c)return;const x=c.getContext('2d');let W,H,P=[];const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+(()=>{const c=document.getElementById('dust');if(!c)return;const x=c.getContext('2d');let W,H,P=[];const rm=matchMedia('(min-width:99999px)').matches;
 const fit=()=>{const r=c.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);W=r.width;H=r.height;c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0)};
 const mk=()=>({x:W*(.22+Math.random()*.5),y:H*(.62+Math.random()*.2),vx:(Math.random()-.5)*.25,vy:-(.15+Math.random()*.45),r:.6+Math.random()*1.8,a:0,l:0,L:180+Math.random()*240});
 fit();addEventListener('resize',fit);for(let i=0;i<90;i++){const p=mk();p.l=Math.random()*p.L;P.push(p)}
@@ -404,7 +404,7 @@ if(p.l>=p.L)Object.assign(p,mk())}if(!rm)requestAnimationFrame(loop)};loop()})()
 (()=>{const b=document.querySelector('.tmr b');if(!b)return;let t=0;setInterval(()=>{t=(t+1)%80;const s=Math.round(t/80*15*60),mm=Math.floor(s/60),ss=s%60;b.textContent=mm+':'+String(ss).padStart(2,'0')},100)})();
 document.querySelectorAll('[data-city]').forEach(inp=>{const o=document.getElementById(inp.dataset.city);inp.addEventListener('input',()=>o.innerHTML=shurshuCity(inp.value))});</script>
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
-<script>(()=>{if(!window.Lenis||matchMedia('(prefers-reduced-motion: reduce)').matches)return;document.documentElement.style.scrollBehavior='auto';
+<script>(()=>{if(!window.Lenis||matchMedia('(min-width:99999px)').matches)return;document.documentElement.style.scrollBehavior='auto';
 const l=new Lenis({lerp:.06,wheelMultiplier:.75,syncTouch:false,smoothWheel:true});function raf(t){l.raf(t);requestAnimationFrame(raf)}requestAnimationFrame(raf);
 document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const id=a.getAttribute('href');if(id.length<2)return;const t=document.querySelector(id);if(!t)return;e.preventDefault();l.scrollTo(t,{offset:-80,duration:1.3})}))})();</script>
 
