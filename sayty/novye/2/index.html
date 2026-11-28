@@ -454,7 +454,7 @@ function seek(k){run++;reset();// мгновенно доводим состоя
 async function playFrom(k){const r=++run;let first=true;try{for(let j=k;;j=(j+1)%steps.length){if(j===0&&!first){reset();await sleep(50,r)}first=false;fg.classList.remove('on');scene(j);text(j);await steps[j](r)}}catch(e){}}
 btns.forEach(b=>b.addEventListener('click',()=>seek(+b.dataset.k)));
 if(rm){scene(1);text(1);return}playFrom(0)})();
-(()=>{const c=document.getElementById('cmp');if(!c)return;const D=[['img/p08.jpg','Бутылка 0,8 кг','~231 ₽','199 ₽',199/231,32],['img/p8.jpg','Песок 8 кг','~915 ₽','679 ₽',679/915,236],['img/p32.jpg','Бутылка 3,2 кг','~490 ₽','389 ₽',389/490,101],['img/pset.jpg','Набор 2 × 8 кг','~1 830 ₽','1 309 ₽',1349/1830,481]];
+(()=>{const c=document.getElementById('cmp');if(!c)return;const D=[['img/p08.jpg','Бутылка 0,8 кг','~231 ₽','199 ₽',199/231,32],['img/p8.jpg','Песок 8 кг','~915 ₽','679 ₽',679/915,236],['img/p32.jpg','Бутылка 3,2 кг','~490 ₽','389 ₽',389/490,101],['img/pset.jpg','Набор 2 × 8 кг','~1 830 ₽','1 309 ₽',1309/1830,521]];
 const $=i=>document.getElementById(i),dots=[...c.querySelectorAll('.cmp-dots i')];let k=0;
 function show(){const d=D[k];c.classList.add('sw');$('cmpw').style.width='0';setTimeout(()=>{$('cmpi').src=d[0];$('cmpn').textContent=d[1];$('cmpo').textContent=d[2];$('cmpm').textContent=d[3];c.classList.remove('sw');
 dots.forEach((x,j)=>x.classList.toggle('on',j===k));setTimeout(()=>{$('cmpw').style.width=(d[4]*100)+'%'},150);const t0=performance.now();const f=t=>{const p=Math.min(1,(t-t0)/900);$('cmps').textContent=Math.round(d[5]*p)+' ₽';if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)},300)}
