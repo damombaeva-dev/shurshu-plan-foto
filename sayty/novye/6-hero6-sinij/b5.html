@@ -174,7 +174,27 @@ html,body{overflow-x:clip;background:var(--b1)}
 .sw a{display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:0 11px;border-radius:999px;color:var(--navy);text-decoration:none}
 .sw a b{display:grid;place-items:center;width:20px;height:20px;border-radius:50%;background:#dbe8ff;font-size:11px}
 .sw a.on{background:linear-gradient(180deg,var(--navy2),var(--navy));color:#fff}.sw a.on b{background:rgba(255,255,255,.22)}
-@media(max-width:900px){.sw a em{display:none}.sw a{padding:0 7px}}
+.sw a:not(.on) em{display:none}.sw a{padding:0 8px}
+@media(max-width:700px){.sw a em{display:none}.sw a{padding:0 5px}.sw a b{width:22px;height:22px}}
+.ozw{margin-top:30px}
+.oz{position:relative;display:inline-flex;align-items:center;flex-wrap:wrap;gap:10px 16px;text-align:left}
+.oz .hl{position:relative;display:inline-block;padding:10px 58px 11px 18px;font:800 clamp(22px,2.3vw,34px)/1 var(--h);letter-spacing:-.03em;color:var(--navy);white-space:nowrap;isolation:isolate}
+.oz .hl::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:12px 18px 14px 20px;background:#fff;transform:skew(-6deg) scaleX(0);transform-origin:left;animation:mark .7s .5s cubic-bezier(.6,0,.2,1) forwards,glow 2.4s 1.4s ease-in-out infinite;box-shadow:0 0 0 rgba(255,255,255,0)}
+.oz .hl span{opacity:0;animation:pop .4s .85s forwards}
+@keyframes mark{to{transform:skew(-6deg) scaleX(1)}}
+@keyframes glow{0%,100%{box-shadow:0 0 0 0 rgba(255,255,255,.0),0 18px 40px -16px rgba(0,20,100,.9)}50%{box-shadow:0 0 34px 6px rgba(255,255,255,.55),0 18px 40px -16px rgba(0,20,100,.9)}}
+.oz .st{position:absolute;right:-18px;top:-26px;display:grid;place-items:center;width:62px;height:62px;border-radius:50%;background:linear-gradient(160deg,var(--navy2),var(--navy));color:#fff;font:800 17px/1 var(--h);letter-spacing:-.03em;transform:rotate(12deg);box-shadow:0 10px 22px -8px rgba(0,20,120,.9);animation:wob 2.4s ease-in-out infinite;z-index:2}
+.oz .st small{display:block;font:700 9px/1 var(--f);letter-spacing:.06em;margin-bottom:-12px}
+.oz .st::before{content:"";position:absolute;inset:-5px;border-radius:50%;border:2px solid #fff;animation:ring 2.4s ease-out infinite}
+@keyframes wob{0%,100%{transform:rotate(12deg) scale(1)}50%{transform:rotate(4deg) scale(1.08)}}
+@keyframes ring{0%{opacity:.9;transform:scale(.9)}100%{opacity:0;transform:scale(1.35)}}
+.oz .dr{display:inline-flex;align-items:baseline;gap:10px;white-space:nowrap;color:#fff}
+.oz .dr em{font:600 15px/1 var(--f);color:var(--wsoft)}
+.oz .dr s{position:relative;text-decoration:none;font:700 clamp(18px,1.6vw,22px)/1 var(--h);color:var(--wsoft)}
+.oz .dr s::after{content:"";position:absolute;left:-3px;right:-3px;top:50%;height:3px;border-radius:2px;background:#fff;transform:scaleX(0) rotate(-8deg);transform-origin:left;animation:strike .45s .3s ease-out forwards}
+@keyframes strike{to{transform:scaleX(1) rotate(-8deg)}}
+.oz .dr b{font:800 clamp(30px,3vw,46px)/1 var(--h);letter-spacing:-.04em;color:#fff;text-shadow:0 0 30px rgba(255,255,255,.55);font-variant-numeric:tabular-nums}
+@keyframes pop{to{opacity:1;transform:none}}
 em{font-style:normal}
 
 .s5 .wrap.g{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,4vw,60px);align-items:center;min-height:calc(100svh - 72px);padding-block:30px 90px}
@@ -214,13 +234,17 @@ em{font-style:normal}
 <div class="pv"><div class="rail" role="tablist" aria-label="Кто купается"><button type="button" class="on" data-i="0"><img src="img/g-shin2.webp" alt="">Шиншилла<i></i></button><button type="button" class="" data-i="1"><img src="img/g-degu.webp" alt="">Дегу<i></i></button><button type="button" class="" data-i="2"><img src="img/g-hom.webp" alt="">Хомяк<i></i></button><button type="button" class="" data-i="3"><img src="img/g-pesch.webp" alt="">Песчанка<i></i></button><button type="button" class="" data-i="4"><img src="img/g-dzh.webp" alt="">Джунгарик<i></i></button></div>
 <div class="phw"><div class="phone"><div class="scr"><span class="isl"></span><div class="sb"><span>9:41</span><span>Шуршу</span></div><div class="pn on"><div class="ph"><img src="img/g-shin2.webp" alt="Шиншилла купается в песке"></div><h3>Шиншилла</h3><p>Купание в песке заменяет шиншилле воду: шёрстка становится чистой и пушистой.</p><div class="rec"><img src="img/f2.webp" alt=""><div><small>Советуем · 8 кг</small><b>679 ₽</b><s>915 ₽</s></div></div></div><div class="pn"><div class="ph"><img src="img/g-degu.webp" alt="Дегу купается в песке"></div><h3>Дегу</h3><p>Дегу любят валяться в песке. Мелкие гранулы не травмируют кожу.</p><div class="rec"><img src="img/f1.webp" alt=""><div><small>Советуем · 3,2 кг</small><b>389 ₽</b><s>489 ₽</s></div></div></div><div class="pn"><div class="ph"><img src="img/g-hom.webp" alt="Хомяк купается в песке"></div><h3>Хомяк</h3><p>Небольшая купалка с песком помогает хомяку чистить шёрстку.</p><div class="rec"><img src="img/f5.webp" alt=""><div><small>Советуем · 0,8 кг</small><b>199 ₽</b><s>231 ₽</s></div></div></div><div class="pn"><div class="ph"><img src="img/g-pesch.webp" alt="Песчанка купается в песке"></div><h3>Песчанка</h3><p>Песчанки роют и купаются. Песок мытый, мини-гранулы 0,1–0,3 мм.</p><div class="rec"><img src="img/f5.webp" alt=""><div><small>Советуем · 0,8 кг</small><b>199 ₽</b><s>231 ₽</s></div></div></div><div class="pn"><div class="ph"><img src="img/g-dzh.webp" alt="Джунгарик купается в песке"></div><h3>Джунгарик</h3><p>Для малыша хватит маленькой фасовки, тальк идёт в подарок.</p><div class="rec"><img src="img/f5.webp" alt=""><div><small>Советуем · 0,8 кг</small><b>199 ₽</b><s>231 ₽</s></div></div></div></div></div></div></div>
 <div class="blur"><span class="badge"><b>НОВОЕ</b>Заказ прямо на сайте, получение в Ozon</span>
-<h1 class="h1b">Песок для грызунов</h1><p class="subb">Мытый кварцевый песок для купания. <b>Дешевле, чем на Ozon: от 199 ₽.</b> Оплачиваете здесь, забираете в пункте выдачи Ozon.</p>
+<h1 class="h1b">Песок для грызунов</h1><p class="subb">Мытый кварцевый песок для купания, <b>от 199 ₽</b>. Оплачиваете здесь, забираете в пункте выдачи Ozon, доставка бесплатная.</p>
 <div class="pills"><span class="pl w"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="9" r="2"/><circle cx="15" cy="7" r="1.5"/><circle cx="16" cy="15" r="2.2"/><circle cx="9" cy="16" r="1.4"/></svg>0,1–0,3 мм</span><span class="pl n">мытый</span><span class="pl g"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10h16v10H4zM3 7h18v3H3zM12 7v13M12 7c-1.5-3-5-3-5-1s3 1 5 1zm0 0c1.5-3 5-3 5-1s-3 1-5 1z"/></svg>тальк в подарок</span></div>
-<div class="acts"><a class="btn wh" href="../6-v3/index.html#vybor">Выбрать фасовку <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn gl" href="../6-v3/index.html#kak-zakazat">Как проходит заказ</a></div>
+<div class="ozw"><div class="oz" aria-label="Дешевле, чем на Ozon, до минус 26%"><span class="hl"><span>Дешевле, чем на Ozon</span><span class="st"><small>до</small>−26%</span></span><span class="dr"><em>3,2 кг</em><s>489 ₽</s><b data-v="389">389 ₽</b></span></div></div><div class="acts"><a class="btn wh" href="../6-v3/index.html#vybor">Выбрать фасовку <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn gl" href="../6-v3/index.html#kak-zakazat">Как проходит заказ</a></div>
 <div class="who"><span><img src="img/g-shin2.webp" alt=""><img src="img/g-degu.webp" alt=""><img src="img/g-hom.webp" alt=""><img src="img/g-pesch.webp" alt=""><img src="img/g-dzh.webp" alt=""></span>для шиншилл, дегу, хомяков и песчанок</div></div>
 </div></section>
-<nav class="sw" aria-label="Варианты первого экрана"><a href="b1.html" class=""><b>1</b><em>Купание</em></a><a href="b2.html" class=""><b>2</b><em>Слои песка</em></a><a href="b3.html" class=""><b>3</b><em>Песочная планета</em></a><a href="b4.html" class=""><b>4</b><em>Кольцо фото</em></a><a href="b5.html" class="on"><b>5</b><em>Кто купается</em></a><a href="index.html" class=""><b>6</b><em>Телефон</em></a></nav>
-<script>
+<nav class="sw" aria-label="Варианты первого экрана"><a href="b1.html" class=""><b>1</b><em>Купание</em></a><a href="b2.html" class=""><b>2</b><em>Слои песка</em></a><a href="b3.html" class=""><b>3</b><em>Песочная планета</em></a><a href="b4.html" class=""><b>4</b><em>Кольцо фото</em></a><a href="b5.html" class="on"><b>5</b><em>Кто купается</em></a><a href="index.html" class=""><b>6</b><em>Телефон</em></a><a href="b6.html" class=""><b>7</b><em>Из песка</em></a><a href="b7.html" class=""><b>8</b><em>Переключатель</em></a><a href="b8.html" class=""><b>9</b><em>Песочный круг</em></a><a href="b9.html" class=""><b>10</b><em>Кино</em></a><a href="b10.html" class=""><b>11</b><em>Письмо</em></a></nav>
+<script>const OZD=[["0,8 кг", 231, 199], ["3,2 кг", 489, 389], ["8 кг", 915, 679]];
+document.querySelectorAll(".oz .dr").forEach(function(r){var k=1;
+function run(){var d=OZD[k];r.innerHTML="<em>"+d[0]+"</em><s>"+d[1]+" ₽</s><b>"+d[1]+" ₽</b>";var b=r.querySelector("b"),t0=null;
+setTimeout(function(){requestAnimationFrame(function st(t){if(!t0)t0=t;var p=Math.min(1,(t-t0)/900),e=1-Math.pow(1-p,3);b.textContent=Math.round(d[1]-(d[1]-d[2])*e)+" ₽";if(p<1)requestAnimationFrame(st)})},750)}
+run();setInterval(function(){k=(k+1)%3;run()},3600)});
 const bt=[...document.querySelectorAll('.rail button')],pn=[...document.querySelectorAll('.pn')];let i=0,tm;
 function go(n){bt[i].classList.remove('on');pn[i].classList.remove('on');i=n;bt[i].classList.add('on');pn[i].classList.add('on');clearTimeout(tm);tm=setTimeout(()=>go((i+1)%bt.length),3600)}
 bt.forEach((b,n)=>b.addEventListener('click',()=>go(n)));tm=setTimeout(()=>go(1),3600);</script></body></html>

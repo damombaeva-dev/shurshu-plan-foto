@@ -241,7 +241,27 @@ html,body{overflow-x:clip;background:var(--b1)}
 .sw a{display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:0 11px;border-radius:999px;color:var(--navy);text-decoration:none}
 .sw a b{display:grid;place-items:center;width:20px;height:20px;border-radius:50%;background:#dbe8ff;font-size:11px}
 .sw a.on{background:linear-gradient(180deg,var(--navy2),var(--navy));color:#fff}.sw a.on b{background:rgba(255,255,255,.22)}
-@media(max-width:900px){.sw a em{display:none}.sw a{padding:0 7px}}</style></head><body>
+.sw a:not(.on) em{display:none}.sw a{padding:0 8px}
+@media(max-width:700px){.sw a em{display:none}.sw a{padding:0 5px}.sw a b{width:22px;height:22px}}
+.ozw{margin-top:30px}
+.oz{position:relative;display:inline-flex;align-items:center;flex-wrap:wrap;gap:10px 16px;text-align:left}
+.oz .hl{position:relative;display:inline-block;padding:10px 58px 11px 18px;font:800 clamp(22px,2.3vw,34px)/1 var(--h);letter-spacing:-.03em;color:var(--navy);white-space:nowrap;isolation:isolate}
+.oz .hl::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:12px 18px 14px 20px;background:#fff;transform:skew(-6deg) scaleX(0);transform-origin:left;animation:mark .7s .5s cubic-bezier(.6,0,.2,1) forwards,glow 2.4s 1.4s ease-in-out infinite;box-shadow:0 0 0 rgba(255,255,255,0)}
+.oz .hl span{opacity:0;animation:pop .4s .85s forwards}
+@keyframes mark{to{transform:skew(-6deg) scaleX(1)}}
+@keyframes glow{0%,100%{box-shadow:0 0 0 0 rgba(255,255,255,.0),0 18px 40px -16px rgba(0,20,100,.9)}50%{box-shadow:0 0 34px 6px rgba(255,255,255,.55),0 18px 40px -16px rgba(0,20,100,.9)}}
+.oz .st{position:absolute;right:-18px;top:-26px;display:grid;place-items:center;width:62px;height:62px;border-radius:50%;background:linear-gradient(160deg,var(--navy2),var(--navy));color:#fff;font:800 17px/1 var(--h);letter-spacing:-.03em;transform:rotate(12deg);box-shadow:0 10px 22px -8px rgba(0,20,120,.9);animation:wob 2.4s ease-in-out infinite;z-index:2}
+.oz .st small{display:block;font:700 9px/1 var(--f);letter-spacing:.06em;margin-bottom:-12px}
+.oz .st::before{content:"";position:absolute;inset:-5px;border-radius:50%;border:2px solid #fff;animation:ring 2.4s ease-out infinite}
+@keyframes wob{0%,100%{transform:rotate(12deg) scale(1)}50%{transform:rotate(4deg) scale(1.08)}}
+@keyframes ring{0%{opacity:.9;transform:scale(.9)}100%{opacity:0;transform:scale(1.35)}}
+.oz .dr{display:inline-flex;align-items:baseline;gap:10px;white-space:nowrap;color:#fff}
+.oz .dr em{font:600 15px/1 var(--f);color:var(--wsoft)}
+.oz .dr s{position:relative;text-decoration:none;font:700 clamp(18px,1.6vw,22px)/1 var(--h);color:var(--wsoft)}
+.oz .dr s::after{content:"";position:absolute;left:-3px;right:-3px;top:50%;height:3px;border-radius:2px;background:#fff;transform:scaleX(0) rotate(-8deg);transform-origin:left;animation:strike .45s .3s ease-out forwards}
+@keyframes strike{to{transform:scaleX(1) rotate(-8deg)}}
+.oz .dr b{font:800 clamp(30px,3vw,46px)/1 var(--h);letter-spacing:-.04em;color:#fff;text-shadow:0 0 30px rgba(255,255,255,.55);font-variant-numeric:tabular-nums}
+@keyframes pop{to{opacity:1;transform:none}}</style></head><body>
 <section class="hs"><img class="dunes" src="img/g-dunes.webp" alt="" width="1792" height="768"><div class="wrap">
 <nav class="nv"><span class="sq" aria-hidden="true"><span class="burger"><i></i><i></i><i></i></span></span><a class="nm" href="../6-v3/index.html">Шуршу</a>
 <div class="links"><a class="on" href="../6-v3/index.html#vybor">Товар</a><a href="../6-v3/index.html#pesok">Характеристики</a><a href="../6-v3/index.html#dlya-kogo">Эффект купания</a><a href="../6-v3/index.html#kak-zakazat">Способ применения</a><a href="../6-v3/index.html#voprosy">Вопросы</a></div>
@@ -249,8 +269,8 @@ html,body{overflow-x:clip;background:var(--b1)}
 <div class="hc"><div class="blur">
 <div class="pills"><span class="pl w">100%</span><span class="pl n">натуральный</span></div>
 <h1>Песок для грызунов</h1>
-<p class="sub">Мытый кварцевый песок для купания. <b>Дешевле, чем на Ozon: от 199 ₽.</b> Оплачиваете здесь, забираете в пункте выдачи Ozon.</p>
-<div class="acts"><a class="btn go" href="../6-v3/index.html#vybor">Выбрать фасовку <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn gl" href="../6-v3/index.html#kak-zakazat">Как проходит заказ</a></div></div>
+<p class="sub">Мытый кварцевый песок для купания. Цена <b>от 199 ₽</b>. Оплачиваете здесь, забираете в пункте выдачи Ozon.</p>
+<div class="ozw"><div class="oz" aria-label="Дешевле, чем на Ozon, до минус 26%"><span class="hl"><span>Дешевле, чем на Ozon</span><span class="st"><small>до</small>−26%</span></span><span class="dr"><em>3,2 кг</em><s>489 ₽</s><b data-v="389">389 ₽</b></span></div></div><div class="acts"><a class="btn go" href="../6-v3/index.html#vybor">Выбрать фасовку <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn gl" href="../6-v3/index.html#kak-zakazat">Как проходит заказ</a></div></div>
 <div class="ph2-row"><figure class="ph2 l"><img src="img/g-shin.webp" alt="Шиншилла купается в чистом белом песке" width="700" height="875"><figcaption>Купание в песке<small>шёрстка чистая и пушистая</small></figcaption></figure><figure class="ph2 r"><img src="img/g-pesok.webp" alt="Мелкий белый кварцевый песок сыплется струйкой" width="700" height="875"><figcaption>Мини-гранулы<small>0,1–0,3 мм, мытый</small></figcaption></figure></div>
 <div class="shots">
 <span class="fl f1 pl n">чистый</span><span class="fl f2 pl w">гипоаллергенный</span><span class="fl f3 mmm">ммм...</span><span class="fl f4 pl w">мытый</span>
@@ -270,5 +290,9 @@ html,body{overflow-x:clip;background:var(--b1)}
 </div>
 <div class="below"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h11v10H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg>Доставка в пункт Ozon бесплатно</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6z"/><path d="M8.8 12l2.3 2.3 4.2-4.3"/></svg>Тот же товар, что на Ozon</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10h16v10H4zM3 7h18v3H3zM12 7v13M12 7c-1.5-3-5-3-5-1s3 1 5 1zm0 0c1.5-3 5-3 5-1s-3 1-5 1z"/></svg>Тальк в подарок</span></div>
 </div></div></section>
-<nav class="sw" aria-label="Варианты первого экрана"><a href="b1.html" class=""><b>1</b><em>Купание</em></a><a href="b2.html" class=""><b>2</b><em>Слои песка</em></a><a href="b3.html" class=""><b>3</b><em>Песочная планета</em></a><a href="b4.html" class=""><b>4</b><em>Кольцо фото</em></a><a href="b5.html" class=""><b>5</b><em>Кто купается</em></a><a href="index.html" class="on"><b>6</b><em>Телефон</em></a></nav>
-<script>const s=[...document.querySelectorAll('.sc')];let i=0;setInterval(()=>{s[i].classList.remove('on');i=(i+1)%s.length;s[i].classList.add('on')},3400);</script></body></html>
+<nav class="sw" aria-label="Варианты первого экрана"><a href="b1.html" class=""><b>1</b><em>Купание</em></a><a href="b2.html" class=""><b>2</b><em>Слои песка</em></a><a href="b3.html" class=""><b>3</b><em>Песочная планета</em></a><a href="b4.html" class=""><b>4</b><em>Кольцо фото</em></a><a href="b5.html" class=""><b>5</b><em>Кто купается</em></a><a href="index.html" class="on"><b>6</b><em>Телефон</em></a><a href="b6.html" class=""><b>7</b><em>Из песка</em></a><a href="b7.html" class=""><b>8</b><em>Переключатель</em></a><a href="b8.html" class=""><b>9</b><em>Песочный круг</em></a><a href="b9.html" class=""><b>10</b><em>Кино</em></a><a href="b10.html" class=""><b>11</b><em>Письмо</em></a></nav>
+<script>const OZD=[["0,8 кг", 231, 199], ["3,2 кг", 489, 389], ["8 кг", 915, 679]];
+document.querySelectorAll(".oz .dr").forEach(function(r){var k=1;
+function run(){var d=OZD[k];r.innerHTML="<em>"+d[0]+"</em><s>"+d[1]+" ₽</s><b>"+d[1]+" ₽</b>";var b=r.querySelector("b"),t0=null;
+setTimeout(function(){requestAnimationFrame(function st(t){if(!t0)t0=t;var p=Math.min(1,(t-t0)/900),e=1-Math.pow(1-p,3);b.textContent=Math.round(d[1]-(d[1]-d[2])*e)+" ₽";if(p<1)requestAnimationFrame(st)})},750)}
+run();setInterval(function(){k=(k+1)%3;run()},3600)});const s=[...document.querySelectorAll('.sc')];let i=0;setInterval(()=>{s[i].classList.remove('on');i=(i+1)%s.length;s[i].classList.add('on')},3400);</script></body></html>
