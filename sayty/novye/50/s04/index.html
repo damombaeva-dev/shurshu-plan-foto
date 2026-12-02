@@ -1,0 +1,220 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Шуршу: чек</title><meta name="description" content="Чек сравнения: песок Шуршу дешевле, чем на Ozon, до 25%."><meta name="robots" content="noindex">
+<style>@font-face{font-family:"Rubik";font-weight:400 800;font-display:swap;src:url(../_f/rubik-cyrillic.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}@font-face{font-family:"Rubik";font-weight:400 800;font-display:swap;src:url(../_f/rubik-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20BD,U+2212}@font-face{font-family:"Mono";font-weight:500 700;font-display:swap;src:url(../_f/jetbrainsmono-cyrillic.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}@font-face{font-family:"Mono";font-weight:500 700;font-display:swap;src:url(../_f/jetbrainsmono-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20BD,U+2212}*,*::before,*::after{box-sizing:border-box}[hidden]{display:none!important}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}body{margin:0;-webkit-font-smoothing:antialiased;overflow-x:hidden}img{max-width:100%;display:block}h1,h2,h3,p{margin:0;text-wrap:balance}button{font:inherit;color:inherit;cursor:pointer}a{color:inherit}.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}.rv{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.22,1,.36,1),transform .7s cubic-bezier(.22,1,.36,1)}.rv.in{opacity:1;transform:none}
+:root{--b1:#036DCB;--b2:#01A0EC;--navy:#0A2DB8;--deep:#061A4F;--ink:#0A1A3C;--soft:#5B6A88;--line:#DDE5F2;--paper:#FFFFFF;--h:Rubik,system-ui,sans-serif;--m:Mono,ui-monospace,monospace;color-scheme:light}
+body{background:#F2F6FC;color:var(--ink);font:400 17px/1.55 var(--h)}
+.w{max-width:1240px;margin:0 auto;padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(32px,4vw,54px);line-height:1.05}
+.top{background:radial-gradient(80% 70% at 75% 30%,rgba(1,160,236,.55),transparent 70%),radial-gradient(60% 60% at 10% 90%,rgba(3,109,203,.6),transparent 70%),var(--deep);color:#fff;overflow:hidden}
+.nav{display:flex;justify-content:space-between;align-items:center;padding-block:20px}
+.logo{font:800 24px/1 var(--h);color:#fff;text-decoration:none;display:flex;gap:10px;align-items:center}
+.logo span{font:700 12px var(--m);background:var(--b2);border-radius:6px;padding:4px 6px}
+.oz{display:inline-flex;gap:8px;align-items:center;color:#fff;text-decoration:none;font-weight:500;font-size:15px}
+.oz b{background:#fff;color:#005bff;border-radius:8px;padding:3px 9px;font-weight:800;font-size:13px}
+.hg{display:grid;grid-template-columns:1fr minmax(320px,440px);gap:clamp(30px,6vw,90px);align-items:center;padding-block:30px 70px}
+.hg h1{font-size:clamp(42px,5.4vw,80px);line-height:1}
+.hg h1 .hl{color:var(--deep);background:#fff;padding:0 .14em;border-radius:.12em;-webkit-box-decoration-break:clone;box-decoration-break:clone;display:inline;box-shadow:0 0 0 0 #fff;animation:hlp 2.6s ease-in-out infinite}
+@keyframes hlp{50%{box-shadow:0 0 30px 4px rgba(127,211,255,.75)}}
+.hg p{font-size:clamp(17px,1.4vw,20px);color:#C3D3F4;margin-top:22px;max-width:40ch}
+.tabsr{display:flex;gap:8px;margin-top:30px;flex-wrap:wrap}
+.tabsr button{border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.06);color:#fff;border-radius:12px;padding:10px 16px;font:700 15px var(--m)}
+.tabsr button[aria-pressed=true]{background:#fff;color:var(--deep)}
+.kb{position:relative;overflow:hidden;display:inline-flex;align-items:center;gap:10px;margin-top:22px;background:var(--b2);color:#fff;font:700 18px var(--h);padding:19px 28px;border-radius:14px;text-decoration:none;isolation:isolate}
+.kb::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.55) 50%,transparent 70%);transform:translateX(-100%);animation:sheen 2.8s ease-in-out infinite;z-index:-1}
+@keyframes sheen{60%,100%{transform:translateX(100%)}}
+/* принтер */
+.pr{position:relative;padding-top:24px}
+.slot{height:34px;border-radius:18px 18px 8px 8px;background:linear-gradient(#1D3A82,#0D2563);box-shadow:inset 0 -6px 0 #091B4A,0 10px 30px rgba(0,0,0,.4);position:relative;z-index:2}
+.slot::after{content:"";position:absolute;left:18px;right:18px;bottom:7px;height:5px;border-radius:3px;background:#020B26}
+.paperw{margin:-6px 26px 0;overflow:hidden;position:relative;z-index:1}
+.paper{background:var(--paper);color:var(--ink);font:500 14px/1.55 var(--m);padding:22px 22px 30px;transform:translateY(-100%);
+--z:radial-gradient(circle at 8px 0,transparent 8px,#fff 8.5px);-webkit-mask:var(--z) bottom/16px 12px repeat-x,linear-gradient(#000,#000) top/100% calc(100% - 11px) no-repeat;mask:var(--z) bottom/16px 12px repeat-x,linear-gradient(#000,#000) top/100% calc(100% - 11px) no-repeat}
+.paper.go{transition:transform 3.2s steps(26,end)}.paper.out{transition:transform .6s cubic-bezier(.6,0,.8,.3);transform:translateY(110%) rotate(4deg)!important}
+.paper .c{text-align:center}.paper .sp{border-top:1.5px dashed #9FB0CC;margin:10px 0}
+.paper .r{display:flex;justify-content:space-between;gap:10px}.paper .r b{font-weight:700}
+.paper .x s{color:#8695B3}.paper .big{font-size:22px;font-weight:700}
+.paper .st{margin:14px auto 0;width:max-content;border:3px solid var(--b1);color:var(--b1);border-radius:10px;padding:6px 14px;font-weight:700;font-size:20px;transform:rotate(-6deg)}
+.paper .bc{height:44px;margin-top:14px;background:repeating-linear-gradient(90deg,#0A1A3C 0 2px,transparent 2px 4px,#0A1A3C 4px 5px,transparent 5px 8px,#0A1A3C 8px 11px,transparent 11px 12px)}
+.sec{padding-block:clamp(70px,9vw,120px)}
+.lead{color:var(--soft);font-size:clamp(17px,1.3vw,19px);margin-top:14px;max-width:50ch}
+/* телефон-карусель */
+.phw{display:grid;grid-template-columns:auto 1fr;gap:clamp(30px,6vw,100px);align-items:center}
+.iph{width:300px;aspect-ratio:9/19;border-radius:50px;background:#0b1b3a;padding:12px;position:relative;box-shadow:0 50px 90px -40px rgba(6,26,79,.7),inset 0 0 0 2px #2b3e6a}
+.iph::before{content:"";position:absolute;top:22px;left:50%;width:84px;height:24px;border-radius:14px;background:#000;transform:translateX(-50%);z-index:9}
+.scr{position:relative;height:100%;border-radius:39px;overflow:hidden;background:#F2F5FA}
+.scr>div{position:absolute;inset:0;padding:56px 14px 14px;opacity:0;transform:translateX(40px);transition:opacity .6s,transform .6s cubic-bezier(.22,1,.36,1);display:flex;flex-direction:column;gap:10px;font-size:13px}
+.scr>div.on{opacity:1;transform:none}
+.scr h4{margin:0;font:800 19px var(--h)}
+.scr .cd{background:#fff;border-radius:16px;padding:12px;display:flex;gap:10px;align-items:center}
+.scr .cd img{width:52px;height:64px;object-fit:cover;border-radius:10px}
+.scr .bt{margin-top:auto;background:var(--b1);color:#fff;text-align:center;border-radius:14px;padding:14px;font-weight:700}
+.scr .ok{margin:auto;text-align:center;display:grid;gap:10px;justify-items:center}
+.scr .ok i{width:70px;height:70px;border-radius:50%;background:#16a34a;display:grid;place-items:center;color:#fff}
+.scr .ok i .i{width:34px;height:34px;stroke-width:3}
+.scr .pv{border-radius:16px;overflow:hidden;height:56%}.scr .pv img{width:100%;height:100%;object-fit:cover}
+.scr .oph2{position:absolute;inset:0;padding:0}
+.scr .oph2 .oph{width:100%;height:100%;aspect-ratio:auto;border-radius:0;padding:0;box-shadow:none;background:none}.scr .oph2 .oph::before{display:none}.scr .oph2 .op-scr{border-radius:0}
+.sl{display:grid;gap:10px}
+.sl button{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;text-align:left;border:1px solid var(--line);background:#fff;border-radius:20px;padding:18px 20px;position:relative;overflow:hidden}
+.sl button b{grid-row:span 2;font:700 15px var(--m);width:36px;height:36px;border-radius:10px;background:#EAF2FF;color:var(--b1);display:grid;place-items:center}
+.sl button strong{font-size:19px}.sl button span{color:var(--soft);font-size:15px}
+.sl button::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--b1)}
+.sl button.on{border-color:var(--b1);box-shadow:0 20px 40px -26px rgba(3,109,203,.6)}.sl button.on b{background:var(--b1);color:#fff}
+.sl button.on::after{animation:bar 3.4s linear forwards}@keyframes bar{to{width:100%}}
+.ctl{display:flex;gap:8px;margin-top:6px}.ctl button{border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 14px;font:600 14px var(--h)}
+/* фасовки */
+.seg{position:relative;display:inline-flex;background:#fff;border:1px solid var(--line);border-radius:16px;padding:5px;margin-top:30px}
+.seg button{position:relative;z-index:1;border:0;background:none;padding:12px 26px;font:700 16px var(--m);border-radius:12px;transition:color .3s}
+.seg button[aria-selected=true]{color:#fff}
+.seg .th{position:absolute;top:5px;bottom:5px;border-radius:12px;background:var(--navy);transition:left .45s cubic-bezier(.22,1,.36,1),width .45s cubic-bezier(.22,1,.36,1)}
+.pk{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,60px);align-items:center;margin-top:30px}
+.pk .im{border-radius:30px;overflow:hidden;aspect-ratio:1;background:var(--b1)}.pk .im img{width:100%;height:100%;object-fit:cover;object-position:top;transition:opacity .4s}
+.pk h3{font-size:clamp(34px,4vw,52px)}.pk .fit{color:var(--soft);margin-top:6px}
+.pk .rc{margin-top:24px;background:#fff;border-radius:20px;padding:20px;font:500 15px/1.8 var(--m);border:1px dashed #B7C6DE}
+.pk .rc div{display:flex;justify-content:space-between}.pk .rc .t{font-weight:700;font-size:18px;color:var(--b1);border-top:1.5px dashed #B7C6DE;margin-top:6px;padding-top:6px}
+.pk a{display:inline-flex;gap:10px;align-items:center;margin-top:20px;background:var(--navy);color:#fff;border-radius:14px;padding:17px 24px;font-weight:700;text-decoration:none}
+/* счёт */
+.inv{display:grid;grid-template-columns:1.1fr .9fr;gap:14px;margin-top:40px}
+.ic{background:#fff;border:1px solid var(--line);border-radius:26px;padding:24px}
+.ic .hd{display:flex;justify-content:space-between;align-items:center}.ic .hd small{font:600 13px var(--m);color:var(--soft)}
+.chip{border-radius:99px;padding:5px 12px;font-size:13px;font-weight:700;background:#E7F7EE;color:#0a7a33}
+.ic h3{font-size:24px;margin-top:12px}
+.ic .rw{display:grid;grid-template-columns:auto 1fr;gap:8px 18px;margin-top:16px;font-size:15px}.ic .rw span{color:var(--soft)}.ic .rw b{font-family:var(--m);font-weight:500}
+.stp{display:flex;gap:6px;margin-top:20px}.stp i{flex:1;height:8px;border-radius:4px;background:#E2E8F3;position:relative;overflow:hidden}
+.stp i::after{content:"";position:absolute;inset:0;background:var(--b1);transform:translateX(-101%);animation:fill 8s infinite}
+.stp i:nth-child(2)::after{animation-name:fill2}.stp i:nth-child(3)::after{animation-name:fill3}
+@keyframes fill{0%{transform:translateX(-101%)}10%,95%{transform:none}100%{transform:translateX(-101%)}}
+@keyframes fill2{0%,30%{transform:translateX(-101%)}40%,95%{transform:none}100%{transform:translateX(-101%)}}
+@keyframes fill3{0%,60%{transform:translateX(-101%)}70%,95%{transform:none}100%{transform:translateX(-101%)}}
+.stl{display:flex;justify-content:space-between;font-size:13px;color:var(--soft);margin-top:8px}
+/* заказ */
+.ord{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,60px);align-items:start}
+.of{background:#fff;border-radius:28px;padding:clamp(20px,3vw,32px);display:grid;gap:16px;border:1px solid var(--line)}
+.of-ps{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.of-p input{position:absolute;opacity:0}.of-p span{display:grid;border:1px solid var(--line);border-radius:14px;padding:12px;cursor:pointer;font-family:var(--m);font-size:14px}
+.of-p b{font-size:16px}.of-p em{font-style:normal;color:var(--b1);font-weight:700}.of-p s{color:#97A4BD;font-size:12px}
+.of-p input:checked+span{background:var(--deep);color:#fff;border-color:var(--deep)}.of-p input:checked+span em{color:#7FD3FF}.of-p input:focus-visible+span{outline:3px solid var(--b2)}
+.of-q{display:flex;justify-content:space-between;align-items:center;font-weight:600}
+.of-st{display:flex;align-items:center;gap:6px}.of-st button{width:40px;height:40px;border-radius:10px;border:1px solid var(--line);background:#fff;font-size:18px}.of-st output{font:700 16px var(--m);min-width:26px;text-align:center}
+.of-f{display:grid;gap:8px}.of-f input{font:inherit;border:1px solid var(--line);border-radius:12px;padding:15px}
+.of-sum{font-family:var(--m);display:flex;gap:20px;align-items:end;flex-wrap:wrap;border-top:1.5px dashed var(--line);padding-top:14px}
+.of-sum small{display:block;font-size:12px;color:var(--soft)}.of-sum s{color:#97A4BD;font-size:18px}.of-sum b{font-size:26px}
+.of-sv{margin-left:auto;color:#0a7a33;font-size:14px}
+.of-go{border:0;border-radius:14px;background:var(--b2);color:#fff;font:800 18px var(--h);padding:19px}
+.of-n{font-size:14px;color:var(--soft)}.of-msg{background:#EAF2FF;border-radius:12px;padding:12px}
+.faq{display:grid;gap:8px;margin-top:28px}
+.faq .it{background:#fff;border:1px solid var(--line);border-radius:18px}
+.faq .q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:14px;background:none;border:0;padding:18px 20px;text-align:left;font:700 17px/1.3 var(--h)}
+.faq .pm{color:var(--b1);transition:transform .35s}.faq .open .pm{transform:rotate(45deg)}
+.faq .a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s,filter .4s;filter:blur(3px)}.faq .a>div{overflow:hidden}.faq .a p{padding:0 20px 18px;color:var(--soft)}
+.faq .open .a{grid-template-rows:1fr;filter:none}
+footer{background:var(--deep);color:#AFC2EA;padding-block:40px;font-size:14px}footer .w{display:flex;flex-wrap:wrap;gap:14px 40px;justify-content:space-between}footer b{color:#fff}
+
+.oph{width:min(300px,78vw);aspect-ratio:9/18.5;border-radius:44px;background:#0b1b3a;padding:12px;box-shadow:0 40px 80px -30px rgba(3,40,110,.55),inset 0 0 0 2px rgba(255,255,255,.12);position:relative}
+.oph::before{content:"";position:absolute;top:22px;left:50%;width:80px;height:22px;border-radius:12px;background:#0b1b3a;transform:translateX(-50%);z-index:3}
+.op-scr{height:100%;border-radius:33px;background:#f2f5fa;overflow:hidden;padding:52px 12px 12px;display:flex;flex-direction:column;gap:10px;font-family:system-ui,sans-serif;color:#0b1b3a}
+.op-top{display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:20px;padding:0 4px 6px}
+.op-top b{font-size:12px;background:#005bff;color:#fff;border-radius:8px;padding:3px 8px}
+.op-row,.op-new{background:#fff;border-radius:16px;padding:10px;display:flex;gap:10px;align-items:center}
+.op-row i{width:46px;height:46px;border-radius:10px;background:#e4e9f2;flex:none}.op-row div{flex:1;display:grid;gap:6px}.op-row s{display:block;height:8px;border-radius:4px;background:#e4e9f2}.op-row s.op-sh{width:60%}
+.op-new{box-shadow:0 10px 30px -12px rgba(0,91,255,.45);outline:2px solid #005bff;animation:opin 7s cubic-bezier(.22,1,.36,1) infinite}
+.op-new img{width:46px;height:58px;object-fit:cover;border-radius:10px}.op-new b{font-size:12.5px;line-height:1.25;display:block}
+.op-st{display:grid;margin-top:6px;font-size:11px;font-weight:600}.op-st em{font-style:normal;grid-area:1/1;color:#0a8a3a;opacity:0;animation:opst 7s infinite}
+.op-st em:nth-child(2){animation-delay:2s}.op-st em:nth-child(3){animation-delay:4s}
+@keyframes opin{0%{transform:translateY(-30px) scale(.9);opacity:0}8%,92%{transform:none;opacity:1}100%{opacity:0}}
+@keyframes opst{0%,2%{opacity:0}8%,28%{opacity:1}32%,100%{opacity:0}}
+.op-st em:nth-child(3){animation-name:opst3}@keyframes opst3{0%,57%{opacity:0}60%,96%{opacity:1}100%{opacity:0}}
+
+@media(max-width:960px){.hg,.phw,.pk,.inv,.ord{grid-template-columns:1fr}.pr{max-width:420px;margin:0 auto}.iph{margin:0 auto}}
+@media(max-width:640px){.seg button{padding:12px 16px}.of-ps{grid-template-columns:1fr}.iph{width:270px}.paperw{margin-inline:16px}.paper{font-size:12.5px;padding:18px 16px 26px}}
+</style></head><body>
+<div class="top"><header class="w nav"><a class="logo" href="./">Шуршу <span>ЧЕК</span></a><a class="oz" href="https://www.ozon.ru/product/pesok-0-8kg-dlya-kupaniya-gryzunov-shinshill-homyakov-degu-peschanok-peschanyy-napolnitel-4843583934/" target="_blank" rel="noopener"><b>Ozon</b>Мы на Ozon</a></header>
+<section class="w hg"><div>
+<h1>Посмотрите на чек: <span class="hl">дешевле, чем на&nbsp;Ozon</span> до&nbsp;25%</h1>
+<p>Песок для купания грызунов Шуршу. Оплата на этом сайте, без комиссии площадки. Заказ приходит в ваше приложение Ozon, забираете в пункте выдачи.</p>
+<div class="tabsr" role="group" aria-label="Фасовка в чеке"><button type="button" data-i="0" aria-pressed="false">0,8 кг</button><button type="button" data-i="1" aria-pressed="false">3,2 кг</button><button type="button" data-i="2" aria-pressed="true">8 кг</button></div>
+<a class="kb" href="#zakaz">Заказать по этой цене <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+<div class="pr" aria-live="polite"><div class="slot"></div><div class="paperw"><div class="paper" id="paper"><div class="c"><b>ШУРШУ</b><br>песок для купания грызунов</div><div class="sp"></div>
+<div class="r"><span>Товар</span><b>Шуршу 8 кг</b></div><div class="r"><span>Продавец</span><b>ИП ···</b></div><div class="sp"></div>
+<div class="r x"><span>Цена на Ozon</span><s>915 ₽</s></div><div class="r"><span>Комиссия площадки</span><span>0 ₽</span></div>
+<div class="r"><span>Доставка в ПВЗ Ozon</span><span>есть</span></div><div class="sp"></div>
+<div class="r big"><span>ИТОГО</span><span>679 ₽</span></div><div class="r"><span>Экономия</span><b>236 ₽</b></div>
+<div class="st">−236 ₽ к Ozon</div><div class="bc"></div><div class="c" style="margin-top:6px">заказ появится в приложении Ozon</div></div></div></div></section></div>
+<main>
+<section class="w sec"><div class="phw"><div class="iph"><div class="scr" id="scr">
+<div class="on"><h4>Шуршу</h4><div class="cd"><img src="../_img/k1.webp" alt=""><div><b>Шуршу 3,2 кг</b><br><span style="color:#5B6A88"><s>489 ₽</s> 389 ₽</span></div></div><div class="cd"><span style="font-weight:600">Имя</span></div><div class="cd"><span style="font-weight:600">Телефон, как в Ozon</span></div><div class="bt">Оплатить 389 ₽</div></div>
+<div><div class="ok"><i><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></i><h4>Оплачено</h4><span style="color:#5B6A88">Заказ передан в Ozon.<br>Скоро он появится у вас в приложении.</span></div></div>
+<div><div class="oph2"><div class="oph" aria-label="Так заказ выглядит в приложении Ozon">
+<div class="op-scr"><div class="op-top"><span>Заказы</span><b>Ozon</b></div>
+<div class="op-row op-old"><i></i><div><s></s><s class="op-sh"></s></div></div>
+<div class="op-new"><img src="../_img/k1.webp" alt=""><div><b>Песок для купания Шуршу, 3,2 кг</b><span class="op-st"><em>Оплачен</em><em>Передан в доставку</em><em>Ждёт в пункте выдачи</em></span></div></div>
+<div class="op-row"><i></i><div><s></s><s class="op-sh"></s></div></div>
+<div class="op-row"><i></i><div><s></s><s class="op-sh"></s></div></div></div></div></div></div>
+<div><h4>Пункт выдачи</h4><div class="pv"><img src="../_img/pvz.webp" alt=""></div><div class="cd" style="display:block"><b>Заказ ждёт вас</b><br><span style="color:#5B6A88">Покажите код из приложения Ozon</span></div></div>
+</div></div>
+<div><h2 class="rv">Весь путь заказа на одном экране</h2><p class="lead rv">Здесь вы только платите. Всё остальное делает Ozon, как обычно.</p>
+<div class="sl" style="margin-top:28px"><button type="button" class="on" data-i="0"><b>01</b><strong>Выбираете и платите</strong><span>На этом сайте, картой.</span></button><button type="button" class="" data-i="1"><b>02</b><strong>Оплата прошла</strong><span>Заказ оформляется через Ozon.</span></button><button type="button" class="" data-i="2"><b>03</b><strong>Заказ у вас в Ozon</strong><span>В приложении, в разделе «Заказы».</span></button><button type="button" class="" data-i="3"><b>04</b><strong>Забираете</strong><span>В пункте выдачи или у курьера.</span></button></div>
+<div class="ctl"><button type="button" id="pp">Пауза</button></div></div></div></section>
+
+<section class="w sec" id="fasovki"><h2 class="rv">Выберите фасовку</h2>
+<div class="seg" role="tablist"><button role="tab" type="button" data-i="0" aria-selected="false">0,8 кг</button><button role="tab" type="button" data-i="1" aria-selected="true">3,2 кг</button><button role="tab" type="button" data-i="2" aria-selected="false">8 кг</button><span class="th"></span></div>
+<div class="pk"><div class="im"><img id="pim" src="../_img/k1.webp" alt="Шуршу" loading="lazy"></div><div><h3 id="pw">3,2 кг</h3><p class="fit" id="pf">Подойдёт: дегу, песчанки, 2–3 зверька</p>
+<div class="rc"><div><span>На Ozon</span><s id="po">489 ₽</s></div><div><span>Комиссия площадки</span><span>0 ₽</span></div><div class="t"><span>Здесь</span><span id="pp2">389 ₽</span></div></div>
+<a href="#zakaz" id="pa" data-pick="32">Заказать <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div></section>
+
+<section class="w sec"><h2 class="rv">Продавец один и тот же</h2><p class="lead rv">Посмотрите карточку Шуршу на Ozon и чек после оплаты: там одно и то же ИП.</p>
+<div class="inv"><div class="ic rv"><div class="hd"><small>ЧЕК С ЭТОГО САЙТА</small><span class="chip">ИП совпадает</span></div><h3>ИП ···</h3>
+<div class="rw"><span>ИНН</span><b>···</b><span>ОГРНИП</span><b>···</b><span>Товар</span><b>Шуршу, песок для купания</b></div>
+<div class="stp"><i></i><i></i><i></i></div><div class="stl"><span>Оплачен</span><span>В Ozon</span><span>Получен</span></div></div>
+<div class="ic rv" data-d="100"><div class="hd"><small>КАРТОЧКА НА OZON</small><span class="chip">тот же продавец</span></div><h3>ИП ···</h3>
+<div class="rw"><span>ИНН</span><b>···</b><span>Магазин</span><b>Шуршу</b></div>
+<a class="kb" style="font-size:16px;padding:15px 20px" href="https://www.ozon.ru/product/pesok-0-8kg-dlya-kupaniya-gryzunov-shinshill-homyakov-degu-peschanok-peschanyy-napolnitel-4843583934/" target="_blank" rel="noopener">Открыть на Ozon <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5h5v5M19 5l-8 8M18 14v5H5V6h5"/></svg></a></div></div></section>
+
+<section class="w sec" id="zakaz"><div class="ord"><div><h2 class="rv">Заказ</h2><p class="lead rv">Имя и телефон укажите как в Ozon, чтобы заказ появился у вас в приложении.</p><div class="faq" data-acc><div class="it open"><button class="q" aria-expanded="true"><span>Почему здесь дешевле, чем на Ozon?</span><svg class="i pm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button><div class="a"><div><p>С каждой продажи на Ozon продавец платит комиссию. Здесь заказ идёт без неё, и эту разницу мы оставляем вам. Поэтому цена всегда ниже, до 25%.</p></div></div></div><div class="it"><button class="q" aria-expanded="false"><span>Это тот же песок, что на Ozon?</span><svg class="i pm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button><div class="a"><div><p>Да. Тот же песок Шуршу, тот же продавец и тот же склад. Ниже на странице есть ссылка на наш магазин на Ozon, сверьте продавца сами.</p></div></div></div><div class="it"><button class="q" aria-expanded="false"><span>Где я увижу свой заказ?</span><svg class="i pm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button><div class="a"><div><p>В приложении Ozon, в разделе «Заказы», как любой другой заказ. Там же статус и срок доставки.</p></div></div></div><div class="it"><button class="q" aria-expanded="false"><span>Как забрать?</span><svg class="i pm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button><div class="a"><div><p>В любом пункте выдачи Ozon или курьером, как вы привыкли.</p></div></div></div><div class="it"><button class="q" aria-expanded="false"><span>Что если заказ не придёт?</span><svg class="i pm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button><div class="a"><div><p>Заказ идёт через Ozon, поэтому он отслеживается на каждом шаге. Если что-то пойдёт не так, мы вернём деньги.</p></div></div></div><div class="it"><button class="q" aria-expanded="false"><span>Кому подходит песок?</span><svg class="i pm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button><div class="a"><div><p>Шиншиллам, дегу, хомякам, джунгарикам и песчанкам. Купание в песке заменяет им мытьё водой.</p></div></div></div></div></div><form class="of" data-of novalidate>
+<div class="of-ps" role="radiogroup" aria-label="Фасовка"><label class="of-p"><input type="radio" name="p" value="08" data-p="199" data-o="231"><span><b>0,8 кг</b><em>199 ₽</em><s>231 ₽</s></span></label><label class="of-p"><input type="radio" name="p" value="32" data-p="389" data-o="489" checked><span><b>3,2 кг</b><em>389 ₽</em><s>489 ₽</s></span></label><label class="of-p"><input type="radio" name="p" value="8" data-p="679" data-o="915"><span><b>8 кг</b><em>679 ₽</em><s>915 ₽</s></span></label></div>
+<div class="of-q"><span>Количество</span><div class="of-st"><button type="button" data-d="-1" aria-label="Меньше">−</button><output>1</output><button type="button" data-d="1" aria-label="Больше">+</button></div></div>
+<div class="of-f"><input name="n" autocomplete="name" placeholder="Имя и фамилия" aria-label="Имя и фамилия"><input name="t" type="tel" autocomplete="tel" placeholder="Телефон, как в Ozon" aria-label="Телефон"></div>
+<div class="of-sum"><div><small>На Ozon</small><s data-oz></s></div><div><small>Здесь</small><b data-tot></b></div><div class="of-sv">Экономия <b data-sv></b></div></div>
+<button class="of-go" type="submit">Оплатить <span data-tot2></span></button>
+<p class="of-n">Оплата картой на этой странице. Потом заказ появится в вашем приложении Ozon, забираете в пункте выдачи или у курьера.</p>
+<p class="of-msg" hidden>Спасибо! Оплата подключается, скоро здесь будет форма банка.</p></form></div></section>
+</main>
+<footer><div class="w"><span><b>Шуршу</b>, песок для купания грызунов</span><span>ИП ··· · ИНН ··· · ОГРНИП ···</span><a href="https://www.ozon.ru/product/pesok-0-8kg-dlya-kupaniya-gryzunov-shinshill-homyakov-degu-peschanok-peschanyy-napolnitel-4843583934/" target="_blank" rel="noopener">Магазин на Ozon</a></div></footer>
+<script>
+(()=>{const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(el.dataset.d||0)+'ms';io.observe(el)});
+const fmt=n=>String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g,' ');
+const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;co.unobserve(e.target);const el=e.target,to=+el.dataset.count,fr=+(el.dataset.from||0),t0=performance.now(),d=+(el.dataset.dur||1400);
+(function f(t){const k=Math.min(1,(t-t0)/d),q=1-Math.pow(1-k,3);el.textContent=fmt(fr+(to-fr)*q);if(k<1)requestAnimationFrame(f)})(t0)}),{threshold:.4});
+document.querySelectorAll('[data-count]').forEach(el=>co.observe(el));
+document.querySelectorAll('[data-acc] .q').forEach(b=>b.addEventListener('click',()=>{const it=b.parentElement,open=it.classList.contains('open');
+it.parentElement.querySelectorAll('.open').forEach(x=>{x.classList.remove('open');x.querySelector('.q').setAttribute('aria-expanded','false')});
+if(!open){it.classList.add('open');b.setAttribute('aria-expanded','true')}}));})();
+
+const RC=["<div class=\"c\"><b>ШУРШУ</b><br>песок для купания грызунов</div><div class=\"sp\"></div>\n<div class=\"r\"><span>Товар</span><b>Шуршу 0,8 кг</b></div><div class=\"r\"><span>Продавец</span><b>ИП ···</b></div><div class=\"sp\"></div>\n<div class=\"r x\"><span>Цена на Ozon</span><s>231 ₽</s></div><div class=\"r\"><span>Комиссия площадки</span><span>0 ₽</span></div>\n<div class=\"r\"><span>Доставка в ПВЗ Ozon</span><span>есть</span></div><div class=\"sp\"></div>\n<div class=\"r big\"><span>ИТОГО</span><span>199 ₽</span></div><div class=\"r\"><span>Экономия</span><b>32 ₽</b></div>\n<div class=\"st\">−32 ₽ к Ozon</div><div class=\"bc\"></div><div class=\"c\" style=\"margin-top:6px\">заказ появится в приложении Ozon</div>", "<div class=\"c\"><b>ШУРШУ</b><br>песок для купания грызунов</div><div class=\"sp\"></div>\n<div class=\"r\"><span>Товар</span><b>Шуршу 3,2 кг</b></div><div class=\"r\"><span>Продавец</span><b>ИП ···</b></div><div class=\"sp\"></div>\n<div class=\"r x\"><span>Цена на Ozon</span><s>489 ₽</s></div><div class=\"r\"><span>Комиссия площадки</span><span>0 ₽</span></div>\n<div class=\"r\"><span>Доставка в ПВЗ Ozon</span><span>есть</span></div><div class=\"sp\"></div>\n<div class=\"r big\"><span>ИТОГО</span><span>389 ₽</span></div><div class=\"r\"><span>Экономия</span><b>100 ₽</b></div>\n<div class=\"st\">−100 ₽ к Ozon</div><div class=\"bc\"></div><div class=\"c\" style=\"margin-top:6px\">заказ появится в приложении Ozon</div>", "<div class=\"c\"><b>ШУРШУ</b><br>песок для купания грызунов</div><div class=\"sp\"></div>\n<div class=\"r\"><span>Товар</span><b>Шуршу 8 кг</b></div><div class=\"r\"><span>Продавец</span><b>ИП ···</b></div><div class=\"sp\"></div>\n<div class=\"r x\"><span>Цена на Ozon</span><s>915 ₽</s></div><div class=\"r\"><span>Комиссия площадки</span><span>0 ₽</span></div>\n<div class=\"r\"><span>Доставка в ПВЗ Ozon</span><span>есть</span></div><div class=\"sp\"></div>\n<div class=\"r big\"><span>ИТОГО</span><span>679 ₽</span></div><div class=\"r\"><span>Экономия</span><b>236 ₽</b></div>\n<div class=\"st\">−236 ₽ к Ozon</div><div class=\"bc\"></div><div class=\"c\" style=\"margin-top:6px\">заказ появится в приложении Ozon</div>"];
+/* принтер */
+(()=>{const pa=document.getElementById('paper'),bs=[...document.querySelectorAll('.tabsr button')];let i=2,tm;
+const print=n=>{clearTimeout(tm);pa.classList.remove('go');pa.classList.add('out');
+setTimeout(()=>{pa.classList.remove('out');pa.style.transform='translateY(-100%)';pa.innerHTML=RC[n];void pa.offsetWidth;pa.classList.add('go');pa.style.transform='translateY(0)';
+bs.forEach((b,j)=>b.setAttribute('aria-pressed',j===n));tm=setTimeout(()=>{i=(n+1)%3;print(i)},7600)},pa.style.transform?600:50)};
+bs.forEach((b,j)=>b.onclick=()=>{i=j;print(j)});setTimeout(()=>print(2),300)})();
+/* телефон */
+(()=>{const sc=[...document.querySelectorAll('#scr>div')],bt=[...document.querySelectorAll('.sl button')];let k=0,run=true,tm;
+const go=n=>{k=n;sc.forEach((s,j)=>s.classList.toggle('on',j===n));bt.forEach((b,j)=>{b.classList.remove('on');if(j===n){void b.offsetWidth;b.classList.add('on')}});clearTimeout(tm);if(run)tm=setTimeout(()=>go((k+1)%sc.length),3400)};
+bt.forEach((b,j)=>b.onclick=()=>go(j));const pp=document.getElementById('pp');pp.onclick=()=>{run=!run;pp.textContent=run?'Пауза':'Дальше';if(run)go((k+1)%sc.length);else clearTimeout(tm)};go(0)})();
+/* вкладки фасовок */
+(()=>{const P=[["08", "0,8 кг", "199\xa0₽", "231\xa0₽", "../_img/k3.webp", "хомяк, джунгарик, песчанка"], ["32", "3,2 кг", "389\xa0₽", "489\xa0₽", "../_img/k1.webp", "дегу, песчанки, 2–3 зверька"], ["8", "8 кг", "679\xa0₽", "915\xa0₽", "../_img/k2.webp", "шиншилла, большая семья"]];const sg=document.querySelector('.seg'),th=sg.querySelector('.th'),bs=[...sg.querySelectorAll('button')];
+const set=n=>{const b=bs[n];th.style.left=b.offsetLeft+'px';th.style.width=b.offsetWidth+'px';bs.forEach((x,j)=>x.setAttribute('aria-selected',j===n));const p=P[n];
+const im=document.getElementById('pim');im.style.opacity=0;setTimeout(()=>{im.src=p[4].replace('../_img/','../_img/');im.style.opacity=1},200);
+document.getElementById('pw').textContent=p[1];document.getElementById('pf').textContent='Подойдёт: '+p[5];document.getElementById('po').textContent=p[3];document.getElementById('pp2').textContent=p[2];document.getElementById('pa').dataset.pick=p[0]};
+bs.forEach((b,j)=>b.onclick=()=>set(j));set(1);addEventListener('resize',()=>set(bs.findIndex(b=>b.getAttribute('aria-selected')==='true')))})();
+
+document.querySelectorAll('[data-of]').forEach(f=>{let q=1;const fmt=n=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,' ')+' ₽';
+const upd=()=>{const r=f.querySelector('input[name=p]:checked'),p=+r.dataset.p*q,o=+r.dataset.o*q;f.querySelector('output').textContent=q;
+f.querySelector('[data-oz]').textContent=fmt(o);f.querySelector('[data-tot]').textContent=fmt(p);f.querySelector('[data-tot2]').textContent=fmt(p);f.querySelector('[data-sv]').textContent=fmt(o-p)};
+f.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{q=Math.max(1,Math.min(10,q+ +b.dataset.d));upd()});
+f.querySelectorAll('input[name=p]').forEach(r=>r.onchange=upd);
+document.querySelectorAll('[data-pick]').forEach(a=>a.addEventListener('click',()=>{const r=f.querySelector('input[value="'+a.dataset.pick+'"]');if(r){r.checked=true;upd()}}));
+f.onsubmit=e=>{e.preventDefault();f.querySelector('.of-msg').hidden=false};upd()});
+</script></body></html>
