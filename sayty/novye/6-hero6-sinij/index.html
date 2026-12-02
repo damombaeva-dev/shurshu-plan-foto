@@ -237,7 +237,11 @@ html,body{overflow-x:clip;background:var(--b1)}
  .tagp{left:8px;right:8px;bottom:8px;padding:8px 8px 8px 12px}.tagp b{font-size:17px}.tagp a{width:32px;height:32px}.tagp s{display:none}
  .chrome span{padding:5px 22px}.sc.ph .bx+.bx{display:none}
 }
-</style></head><body>
+.sw{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:90;display:flex;align-items:center;gap:3px;padding:5px;border-radius:999px;background:rgba(255,255,255,.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 14px 40px -16px rgba(0,20,90,.6);font:600 13px/1 var(--f);white-space:nowrap}
+.sw a{display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:0 11px;border-radius:999px;color:var(--navy);text-decoration:none}
+.sw a b{display:grid;place-items:center;width:20px;height:20px;border-radius:50%;background:#dbe8ff;font-size:11px}
+.sw a.on{background:linear-gradient(180deg,var(--navy2),var(--navy));color:#fff}.sw a.on b{background:rgba(255,255,255,.22)}
+@media(max-width:900px){.sw a em{display:none}.sw a{padding:0 7px}}</style></head><body>
 <section class="hs"><img class="dunes" src="img/g-dunes.webp" alt="" width="1792" height="768"><div class="wrap">
 <nav class="nv"><span class="sq" aria-hidden="true"><span class="burger"><i></i><i></i><i></i></span></span><a class="nm" href="../6-v3/index.html">Шуршу</a>
 <div class="links"><a class="on" href="../6-v3/index.html#vybor">Товар</a><a href="../6-v3/index.html#pesok">Характеристики</a><a href="../6-v3/index.html#dlya-kogo">Эффект купания</a><a href="../6-v3/index.html#kak-zakazat">Способ применения</a><a href="../6-v3/index.html#voprosy">Вопросы</a></div>
@@ -266,4 +270,5 @@ html,body{overflow-x:clip;background:var(--b1)}
 </div>
 <div class="below"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h11v10H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg>Доставка в пункт Ozon бесплатно</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6z"/><path d="M8.8 12l2.3 2.3 4.2-4.3"/></svg>Тот же товар, что на Ozon</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10h16v10H4zM3 7h18v3H3zM12 7v13M12 7c-1.5-3-5-3-5-1s3 1 5 1zm0 0c1.5-3 5-3 5-1s-3 1-5 1z"/></svg>Тальк в подарок</span></div>
 </div></div></section>
+<nav class="sw" aria-label="Варианты первого экрана"><a href="b1.html" class=""><b>1</b><em>Купание</em></a><a href="b2.html" class=""><b>2</b><em>Слои песка</em></a><a href="b3.html" class=""><b>3</b><em>Песочная планета</em></a><a href="b4.html" class=""><b>4</b><em>Кольцо фото</em></a><a href="b5.html" class=""><b>5</b><em>Кто купается</em></a><a href="index.html" class="on"><b>6</b><em>Телефон</em></a></nav>
 <script>const s=[...document.querySelectorAll('.sc')];let i=0;setInterval(()=>{s[i].classList.remove('on');i=(i+1)%s.length;s[i].classList.add('on')},3400);</script></body></html>
