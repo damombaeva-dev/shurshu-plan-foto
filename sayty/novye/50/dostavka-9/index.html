@@ -16,7 +16,7 @@ a{color:inherit;text-decoration:none}
 
 /* ===== блок ===== */
 .dz{position:relative;overflow:hidden;background:radial-gradient(640px 420px at 22% 50%,#1a4bb5 0%,transparent 64%),radial-gradient(560px 380px at 90% 90%,#0e3291 0%,transparent 60%),linear-gradient(160deg,#0a2670,#061a4d)}
-.dz .in{max-width:1440px;margin:0 auto;padding:48px 100px;display:grid;grid-template-columns:280px 1fr;gap:80px;align-items:center}
+.dz .in{max-width:1440px;margin:0 auto;padding:48px 40px;display:grid;grid-template-columns:280px minmax(0,660px);justify-content:center;gap:80px;align-items:center}
 .dz h2{margin:0 0 26px;font:800 clamp(32px,3.3vw,46px)/1.08 Manrope,sans-serif;letter-spacing:-.02em;text-wrap:balance}
 .dz h2 em{font-style:normal;color:var(--acc)}
 .zl{display:flex;align-items:center;gap:12px;margin:0 0 8px;color:var(--acc)}
@@ -33,12 +33,13 @@ a{color:inherit;text-decoration:none}
 @keyframes pop{0%{transform:scale(.9)}55%{transform:scale(1.12)}100%{transform:scale(1)}}
 .st{list-style:none;margin:0;padding:0}
 .st li{position:relative;display:flex;gap:16px;align-items:center;padding:11px 16px;margin:0 -16px;border-radius:16px;border:1px solid transparent;cursor:pointer;transition:background .35s,border-color .35s}
-.st li:hover{background:#ffffff0a}
-.st li.on{background:#5bbcf01f;border-color:#5bbcf0aa}
-.st li.oz.on{background:#005bff26;border-color:#5b8cffaa}
-.st .n{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font:800 15px Manrope,sans-serif;color:var(--n1);background:var(--acc);transition:transform .35s}
+.st li:hover .t{color:#fff}
+.st li.on{background:none;border-color:transparent}
+.st li.oz.on{background:none;border-color:transparent}
+.st .n{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font:800 15px Manrope,sans-serif;color:var(--n1);background:var(--acc);transition:transform .35s,box-shadow .35s}
 .st li.oz .n{background:var(--oz);color:#fff}
-.st li.on .n{transform:scale(1.1)}
+.st li.on .n{transform:scale(1.15);box-shadow:0 0 0 6px #5bbcf033}
+.st li.oz.on .n{box-shadow:0 0 0 6px #005bff40}
 .st .t{font:700 19px/1.3 Manrope,sans-serif;color:#ffffffb3;transition:color .35s}
 .st li.on .t{color:#fff}
 .st .bar{position:absolute;left:66px;right:16px;bottom:6px;height:2px;border-radius:2px;background:#ffffff1f;overflow:hidden;opacity:0;transition:opacity .3s}
@@ -158,7 +159,7 @@ a{color:inherit;text-decoration:none}
 .code small{display:block;font-size:3.4cqw;opacity:.75}.code b{font:800 6cqw Manrope;letter-spacing:.12em}
 .door{margin-top:3cqw;text-align:center;font-size:3.5cqw;color:#5d6b85}
 
-@media (max-width:1100px){.dz .in{padding:56px 40px;grid-template-columns:260px 1fr;gap:48px}.ph{width:260px}}
+@media (max-width:1100px){.dz .in{padding:56px 40px;grid-template-columns:260px minmax(0,660px);gap:48px}.ph{width:260px}}
 @media (max-width:760px){
  .dz .in{display:flex;flex-direction:column;align-items:stretch;gap:0;padding:36px max(16px,env(safe-area-inset-left)) 40px}
  .dz .l{display:contents}
@@ -173,7 +174,7 @@ a{color:inherit;text-decoration:none}
 @media (prefers-reduced-motion:reduce){.pg *{animation-duration:0s!important;animation-delay:0s!important}}
 </style></head><body>
 <div class="top"><h1>Блок «Покупай дешевле, получай как обычно в Ozon»: вариант 9, живой</h1>
-<p>Вариант 9 из схемы 44: подписи зон плашками. Белая «шуршу.рф» и рядом «здесь», синяя «Ozon» и рядом «дальше как обычно». Плашка текущей зоны яркая и подпрыгивает при переходе, вторая приглушена. Без жёлтого. Можно нажать любой шаг.</p></div>
+<p>Вариант 9 из схемы 44: подписи зон плашками. Белая «шуршу.рф» и рядом «здесь», синяя «Ozon» и рядом «дальше как обычно». Плашка текущей зоны яркая и подпрыгивает при переходе, вторая приглушена. Без жёлтого. Без кнопки, ползунка и рамки у шага, всё ближе к центру. Можно нажать любой шаг.</p></div>
 
 <section class="dz" id="dz" aria-label="Как заказать на шуршу.рф">
  <div class="in">
@@ -236,18 +237,17 @@ a{color:inherit;text-decoration:none}
    <div class="lst">
     <div class="zl"><span class="zt">шуршу.рф</span><span class="tx">здесь</span></div>
     <ol class="st">
-     <li class="on"><span class="n">1</span><span class="t">Выберите песок и положите в корзину</span><span class="bar"><i></i></span></li>
-     <li><span class="n">2</span><span class="t">Укажите ваш ПВЗ Ozon или адрес</span><span class="bar"><i></i></span></li>
-     <li><span class="n">3</span><span class="t">Оплатите здесь, на шуршу.рф</span><span class="bar"><i></i></span></li>
+     <li class="on"><span class="n">1</span><span class="t">Выберите песок и положите в корзину</span></li>
+     <li><span class="n">2</span><span class="t">Укажите ваш ПВЗ Ozon или адрес</span></li>
+     <li><span class="n">3</span><span class="t">Оплатите здесь, на шуршу.рф</span></li>
     </ol>
     <div class="zl o"><span class="zt">Ozon</span><span class="tx">дальше как обычно</span></div>
     <ol class="st" start="4">
-     <li class="oz"><span class="n">4</span><span class="t">Заказ появится в вашем аккаунте Ozon</span><span class="bar"><i></i></span></li>
-     <li class="oz"><span class="n">5</span><span class="t">Заберите его в своём ПВЗ или получите у двери</span><span class="bar"><i></i></span></li>
+     <li class="oz"><span class="n">4</span><span class="t">Заказ появится в вашем аккаунте Ozon</span></li>
+     <li class="oz"><span class="n">5</span><span class="t">Заберите его в своём ПВЗ или получите у двери</span></li>
     </ol>
    </div>
-   <div class="fin"><div><b>Всё как обычно, только дешевле. И так всегда!</b><small>Заказ едет с того же склада Ozon, обычно 1–2 дня.</small></div>
-    <a class="btn" href="../s56/#order">Оформить заказ <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
+   <div class="fin"><div><b>Всё как обычно, только дешевле. И так всегда!</b><small>Заказ едет с того же склада Ozon, обычно 1–2 дня.</small></div></div>
   </div>
  </div>
 </section>
@@ -255,14 +255,14 @@ a{color:inherit;text-decoration:none}
 
 <script>
 (()=>{
- const D=4800, pgs=[...document.querySelectorAll('.pg')], lis=[...document.querySelectorAll('.st li')], bars=lis.map(l=>l.querySelector('.bar i')), ph=document.getElementById('ph');
+ const D=4800, pgs=[...document.querySelectorAll('.pg')], lis=[...document.querySelectorAll('.st li')], ph=document.getElementById('ph');
  let k=0, t0=performance.now(), vis=true, paused=0;
  const lst=document.querySelector('.lst'), tgs=[...document.querySelectorAll('.zl .zt')];
  const go=i=>{const z=i>=3, ch=z!==lst.classList.contains('z2');lst.classList.toggle('z2',z);if(ch){const t=tgs[z?1:0];t.classList.remove('pop');void t.offsetWidth;t.classList.add('pop')}k=i;t0=performance.now();pgs.forEach((p,j)=>p.classList.toggle('on',j===i));lis.forEach((l,j)=>l.classList.toggle('on',j===i));ph.classList.toggle('oz',i>=3)};
  lis.forEach((l,i)=>l.addEventListener('click',()=>go(i)));
  new IntersectionObserver(([e])=>{const was=vis;vis=e.isIntersecting;if(vis&&!was)t0=performance.now()-paused},{threshold:.2}).observe(document.getElementById('dz'));
  const tick=now=>{
-  if(vis){const p=(now-t0)/D;paused=now-t0;if(p>=1)go((k+1)%5);bars.forEach((b,j)=>b.style.transform=`scaleX(${j===k?Math.min(1,p):0})`)}
+  if(vis){const p=(now-t0)/D;paused=now-t0;if(p>=1)go((k+1)%5);}
   else{t0=now-paused}
   requestAnimationFrame(tick)};
  go(0);requestAnimationFrame(tick);
