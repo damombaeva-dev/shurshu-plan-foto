@@ -14,7 +14,7 @@ li .w{font:800 40px/1.05 Manrope,sans-serif;letter-spacing:-.02em;color:#ffffff5
 li:nth-child(4) .w{font-size:34px}
 li .d{font:500 16px/1.45 Onest;color:var(--mut);max-height:0;overflow:hidden;opacity:0;transition:max-height .5s,opacity .5s,margin .5s}
 li .bar{height:3px;border-radius:2px;background:#ffffff1a;margin-top:0;overflow:hidden;opacity:0;transition:opacity .3s}
-li .bar i{display:block;height:100%;width:0;background:var(--acc)}
+li .bar i{display:block;height:100%;width:100%;transform:scaleX(0);transform-origin:left;background:var(--acc)}
 li.on .w{color:#fff}li.on .d{max-height:60px;opacity:1;margin-top:6px}li.on .bar{opacity:1;margin-top:10px}
 .cta{display:flex;gap:16px;align-items:center;margin-top:26px}
 .btn{white-space:nowrap;display:inline-flex;align-items:center;gap:14px;background:#fff;color:#0a2670;font:800 17px Manrope;border-radius:99px;padding:8px 8px 8px 24px}
@@ -61,8 +61,8 @@ const CL=[[0,1],[2],[3],[4]],TAGS=['Под микроскопом','Песок �
 let w=0,c=0;
 function play(wi,ci){w=wi;c=ci;const k=CL[w][c];L.forEach((l,j)=>l.classList.toggle('on',j===w));tag.textContent=TAGS[w];
  V.forEach((v,j)=>{if(j===k){v.currentTime=0;v.classList.add('on');v.play().catch(()=>{})}else{v.classList.remove('on');v.pause()}});}
-V.forEach((v,j)=>{v.addEventListener('ended',()=>{if(CL[w][c]!==j)return;if(c+1<CL[w].length)play(w,c+1);else play((w+1)%4,0)});
- v.addEventListener('timeupdate',()=>{if(CL[w][c]!==j)return;const n=CL[w].length,p=(c+v.currentTime/(v.duration||6))/n;L[w].querySelector('.bar i').style.width=(p*100)+'%'})});
+V.forEach((v,j)=>{v.addEventListener('ended',()=>{if(CL[w][c]!==j)return;if(c+1<CL[w].length)play(w,c+1);else play((w+1)%4,0)});});
 L.forEach((l,j)=>l.onclick=()=>play(j,0));
 play(0,0);
+(function tick(){const v=V[CL[w][c]],n=CL[w].length,p=Math.min(1,(c+v.currentTime/(v.duration||6))/n);L.forEach((l,j)=>l.querySelector('.bar i').style.transform='scaleX('+(j===w?p:0)+')');requestAnimationFrame(tick)})();
 </script></body></html>
