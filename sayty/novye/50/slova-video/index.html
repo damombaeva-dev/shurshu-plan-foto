@@ -48,7 +48,6 @@ li{padding:9px 0}li .w{font-size:28px}li:nth-child(4) .w{font-size:24px}li .d{fo
  </div>
  <div class="vid"><span class="tag" id="tag">Под микроскопом</span>
   <video muted playsinline preload="auto" poster="zoom.jpg?v=2" src="zoom.mp4?v=2"></video>
-  <video muted playsinline preload="auto" poster="micro.jpg?v=2" src="micro.mp4?v=2"></video>
   <video muted playsinline preload="auto" poster="bowl.jpg?v=2" src="bowl.mp4?v=2"></video>
   <video muted playsinline preload="auto" poster="hand.jpg?v=2" src="hand.mp4?v=2"></video>
   <video muted playsinline preload="auto" poster="chin.jpg?v=2" src="chin.mp4?v=2"></video>
@@ -57,7 +56,7 @@ li{padding:9px 0}li .w{font-size:28px}li:nth-child(4) .w{font-size:24px}li .d{fo
 <script>
 if(matchMedia('(max-width:760px)').matches)document.querySelectorAll('.vid video').forEach(v=>v.src=v.getAttribute('src').replace('.mp4','-m.mp4'));
 const V=[...document.querySelectorAll('.vid video')],L=[...document.querySelectorAll('li')],tag=document.getElementById('tag');
-const CL=[[0,1],[2],[3],[4]],TAGS=['Под микроскопом','Песок в воде','Сыпем с высоты','Первое знакомство'];
+const CL=[[0],[1],[2],[3]],TAGS=['Под микроскопом','Песок в воде','Сыпем с высоты','Первое знакомство'];
 let w=0,c=0;
 function play(wi,ci){w=wi;c=ci;const k=CL[w][c];L.forEach((l,j)=>l.classList.toggle('on',j===w));tag.textContent=TAGS[w];
  V.forEach((v,j)=>{if(j===k){v.currentTime=0;v.classList.add('on');v.play().catch(()=>{})}else{v.classList.remove('on');v.pause()}});}
