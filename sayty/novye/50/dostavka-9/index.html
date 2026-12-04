@@ -24,11 +24,10 @@ a{color:inherit;text-decoration:none}
 .zl .zt{flex:none;font:800 15px/1 Manrope,sans-serif;padding:8px 13px;border-radius:9px;background:#fff;color:var(--n1);box-shadow:0 0 0 0 #ffffff00;transition:opacity .4s,transform .4s,box-shadow .4s}
 .zl .tx{font:700 15px/1 Manrope,sans-serif;color:var(--mut);transition:opacity .4s}
 .zl.o{color:var(--oz2);margin-top:20px}
-.zl.o .zt{background:var(--oz);color:#fff}
-.lst:not(.z2) .zl.o .zt,.lst.z2 .zl:not(.o) .zt{opacity:.5;transform:scale(.94)}
-.lst:not(.z2) .zl.o .tx,.lst.z2 .zl:not(.o) .tx{opacity:.5}
+.zl.o .zt{background:var(--oz);color:#fff;transition:none;animation:none!important}
+.lst.z2 .zl:not(.o) .zt{opacity:.5;transform:scale(.94)}
+.lst.z2 .zl:not(.o) .tx{opacity:.5}
 .lst:not(.z2) .zl:not(.o) .zt{box-shadow:0 0 0 5px #ffffff1c}
-.lst.z2 .zl.o .zt{box-shadow:0 0 0 5px #005bff40}
 .zl .zt.pop{animation:pop .6s cubic-bezier(.3,1.6,.5,1)}
 @keyframes pop{0%{transform:scale(.9)}55%{transform:scale(1.12)}100%{transform:scale(1)}}
 .st{list-style:none;margin:0;padding:0}
@@ -174,7 +173,7 @@ a{color:inherit;text-decoration:none}
 @media (prefers-reduced-motion:reduce){.pg *{animation-duration:0s!important;animation-delay:0s!important}}
 </style></head><body>
 <div class="top"><h1>Блок «Покупай дешевле, получай как обычно в Ozon»: вариант 9, живой</h1>
-<p>Вариант 9 из схемы 44: подписи зон плашками. Белая «шуршу.рф» и рядом «здесь», синяя «Ozon» и рядом «дальше как обычно». Плашка текущей зоны яркая и подпрыгивает при переходе, вторая приглушена. Без жёлтого. Без кнопки, ползунка и рамки у шага, всё ближе к центру. Можно нажать любой шаг.</p></div>
+<p>Вариант 9 из схемы 44: подписи зон плашками. Белая «шуршу.рф» и рядом «здесь», синяя «Ozon» и рядом «дальше как обычно». Плашка «шуршу.рф» оживает на шагах 1–3, плашка «Ozon» без анимации. Без жёлтого. Без кнопки, ползунка и рамки у шага, всё ближе к центру. Можно нажать любой шаг.</p></div>
 
 <section class="dz" id="dz" aria-label="Как заказать на шуршу.рф">
  <div class="in">
@@ -258,7 +257,7 @@ a{color:inherit;text-decoration:none}
  const D=4800, pgs=[...document.querySelectorAll('.pg')], lis=[...document.querySelectorAll('.st li')], ph=document.getElementById('ph');
  let k=0, t0=performance.now(), vis=true, paused=0;
  const lst=document.querySelector('.lst'), tgs=[...document.querySelectorAll('.zl .zt')];
- const go=i=>{const z=i>=3, ch=z!==lst.classList.contains('z2');lst.classList.toggle('z2',z);if(ch){const t=tgs[z?1:0];t.classList.remove('pop');void t.offsetWidth;t.classList.add('pop')}k=i;t0=performance.now();pgs.forEach((p,j)=>p.classList.toggle('on',j===i));lis.forEach((l,j)=>l.classList.toggle('on',j===i));ph.classList.toggle('oz',i>=3)};
+ const go=i=>{const z=i>=3, ch=z!==lst.classList.contains('z2');lst.classList.toggle('z2',z);if(ch&&!z){const t=tgs[0];t.classList.remove('pop');void t.offsetWidth;t.classList.add('pop')}k=i;t0=performance.now();pgs.forEach((p,j)=>p.classList.toggle('on',j===i));lis.forEach((l,j)=>l.classList.toggle('on',j===i));ph.classList.toggle('oz',i>=3)};
  lis.forEach((l,i)=>l.addEventListener('click',()=>go(i)));
  new IntersectionObserver(([e])=>{const was=vis;vis=e.isIntersecting;if(vis&&!was)t0=performance.now()-paused},{threshold:.2}).observe(document.getElementById('dz'));
  const tick=now=>{
