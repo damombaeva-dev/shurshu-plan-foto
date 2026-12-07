@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ремонт принтеров и МФУ</title>
+<meta name="description" content="Ремонт принтеров и МФУ любой сложности для предприятий и частных клиентов. Выезд мастера, техническое заключение, гарантия. Дмитров и север Московской области.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: клинически точный, спокойный, уверенный: «как в аптеке».
+   IDEA: карта вызова мастера, которая сама проходит протокол ремонта до техзаключения.
+   PICTURE: живое видео мастера у МФУ в стеклянной рамке + бегущий протокол.
+   COLOUR and TYPE: фирменные цвета «Офисных Технологий» (красный #E84C3D, графит #333645, серый #999) в 5 решениях; Manrope + Onest.
+   LAYOUT: фиксированная шапка с телефоном, нижняя панель «Позвонить/Вызвать» на телефоне, переключатель решений 1–5. */
+body{--ink:#f2f3f6;--head:#fff;--mute:#b3b7c4;--acc:#FF6B5B;--btn:#E84C3D;--btnInk:#fff;--btnSh:rgba(232,76,61,.35);--glass:rgba(255,255,255,.05);--glass2:rgba(255,255,255,.09);--line:rgba(255,255,255,.12);--panel:rgba(30,32,42,.86);--hdr:rgba(38,40,52,.82);--ovl:rgba(26,28,37,.94);--ring:#a7abb6;--red:#E84C3D;--word:#d9dbe2;--gridA:.14;--chk:#fff;
+ --bg:radial-gradient(900px 600px at 85% 6%,rgba(232,76,61,.16),transparent 60%),radial-gradient(800px 700px at 5% 40%,rgba(255,255,255,.05),transparent 60%),radial-gradient(900px 700px at 90% 75%,rgba(232,76,61,.10),transparent 60%),linear-gradient(180deg,#2a2d3a 0%,#333645 45%,#2b2e3b 75%,#24262f 100%)}
+body[data-v="2"]{--ink:#2b2e3b;--head:#1d2030;--mute:#5d6272;--acc:#E84C3D;--btn:#E84C3D;--btnInk:#fff;--btnSh:rgba(232,76,61,.28);--glass:rgba(255,255,255,.7);--glass2:#fff;--line:rgba(51,54,69,.12);--panel:rgba(255,255,255,.94);--hdr:rgba(250,250,251,.88);--ovl:rgba(255,255,255,.95);--ring:#9a9a9a;--word:#7d808a;--gridA:.5;--chk:#fff;
+ --bg:radial-gradient(900px 600px at 85% 6%,rgba(232,76,61,.08),transparent 60%),radial-gradient(800px 700px at 5% 40%,rgba(51,54,69,.06),transparent 60%),linear-gradient(180deg,#f6f7f9 0%,#eceef2 50%,#f3f4f6 100%)}
+body[data-v="3"]{--ink:#eef4ff;--head:#fff;--mute:#a9bbe0;--acc:#FF7A6B;--btn:#E84C3D;--btnInk:#fff;--btnSh:rgba(232,76,61,.35);--glass:rgba(255,255,255,.055);--glass2:rgba(255,255,255,.09);--line:rgba(160,196,255,.16);--panel:rgba(7,25,72,.84);--hdr:rgba(6,26,77,.78);--ovl:rgba(5,22,64,.94);--ring:#c9d3ea;--word:#dbe5fb;--gridA:.18;
+ --bg:radial-gradient(900px 600px at 85% 6%,rgba(232,76,61,.14),transparent 60%),radial-gradient(800px 700px at 5% 38%,rgba(18,58,156,.55),transparent 60%),radial-gradient(900px 700px at 90% 70%,rgba(3,109,203,.22),transparent 60%),linear-gradient(180deg,#061a4d 0%,#0a2462 40%,#071d55 70%,#051640 100%)}
+body[data-v="4"]{--ink:#eef1f5;--head:#fff;--mute:#b4bcc8;--acc:#cfe3f2;--btn:#fff;--btnInk:#2c323d;--btnSh:rgba(207,227,242,.3);--glass:rgba(255,255,255,.06);--glass2:rgba(255,255,255,.1);--line:rgba(255,255,255,.14);--panel:rgba(40,46,56,.88);--hdr:rgba(52,59,71,.82);--ovl:rgba(37,43,53,.94);--ring:#c3c9d2;--word:#e3e7ec;--gridA:.14;
+ --bg:radial-gradient(900px 600px at 85% 6%,rgba(207,227,242,.14),transparent 60%),radial-gradient(800px 700px at 5% 45%,rgba(232,76,61,.07),transparent 60%),linear-gradient(180deg,#46505e 0%,#3b4350 40%,#323945 75%,#2a3039 100%)}
+body[data-v="5"]{--ink:#ededf0;--head:#fff;--mute:#9da0a8;--acc:#FF5A49;--btn:#E84C3D;--btnInk:#fff;--btnSh:rgba(232,76,61,.45);--glass:rgba(255,255,255,.04);--glass2:rgba(255,255,255,.08);--line:rgba(255,255,255,.09);--panel:rgba(18,19,23,.9);--hdr:rgba(12,13,16,.82);--ovl:rgba(12,13,16,.95);--ring:#8a8d96;--word:#cfd1d6;--gridA:.1;
+ --bg:radial-gradient(800px 560px at 82% 8%,rgba(232,76,61,.22),transparent 60%),radial-gradient(700px 600px at 8% 55%,rgba(232,76,61,.08),transparent 60%),linear-gradient(180deg,#0d0e11 0%,#141519 50%,#0c0d10 100%)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;color:var(--ink);font:17px/1.6 Onest,system-ui,sans-serif;overflow-x:clip;background:var(--bg);transition:color .4s}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:64px 64px;opacity:var(--gridA);mask-image:linear-gradient(180deg,#000,transparent 70%);-webkit-mask-image:linear-gradient(180deg,#000,transparent 70%)}
+h1,h2,h3,.m{font-family:Manrope,sans-serif;letter-spacing:-.02em;color:var(--head)}
+h1{font-size:clamp(38px,5.4vw,70px);line-height:1.02;margin:18px 0 20px;font-weight:800;text-wrap:balance}
+h2{font-size:clamp(32px,4.2vw,52px);line-height:1.05;margin:0 0 18px;font-weight:800;text-wrap:balance}
+h3{font-size:20px;line-height:1.25;margin:0 0 6px;font-weight:700}
+p{margin:0 0 14px;color:var(--mute)}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+.band{padding:clamp(56px,8vw,110px) 0;position:relative}
+.ic{width:22px;height:22px;stroke-width:1.75;flex:none}
+.hd{position:fixed;top:0;left:0;right:0;z-index:50;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);background:var(--hdr);border-bottom:1px solid var(--line)}
+.hd .wrap{display:flex;align-items:center;gap:22px;height:72px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo svg.lg{width:44px;height:44px;flex:none}
+.logo .wm{font:700 15px/1.15 Onest;letter-spacing:.02em;text-transform:uppercase;color:var(--word)}
+.logo .wm small{display:block;font:500 11.5px Onest;letter-spacing:0;text-transform:none;color:var(--mute)}
+.lg .r{fill:var(--ring)}.lg .t{fill:var(--red)}
+.nav{display:flex;gap:22px;margin-left:auto;font-size:15px;white-space:nowrap}
+.nav a{text-decoration:none;color:var(--mute)}.nav a:hover{color:var(--head)}
+.tel{display:flex;align-items:center;gap:8px;font:800 20px Manrope;text-decoration:none;white-space:nowrap;color:var(--head)}
+.tel .ic{color:var(--acc)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:14px;font:700 16px Manrope;text-decoration:none;border:0;cursor:pointer;white-space:nowrap;transition:transform .2s,box-shadow .2s}
+.btn.w{background:var(--btn);color:var(--btnInk);box-shadow:0 10px 30px var(--btnSh)}
+.btn.w:hover{transform:translateY(-2px);box-shadow:0 14px 40px var(--btnSh)}
+.btn.g{background:var(--glass2);color:var(--head);border:1px solid var(--line)}
+.btn.sm{min-height:44px;padding:0 18px;font-size:15px}
+.pulse{position:relative}.pulse::after{content:"";position:absolute;inset:-4px;border-radius:18px;border:2px solid var(--btn);animation:pl 2.4s infinite}
+@keyframes pl{0%{opacity:.8;transform:scale(.96)}100%{opacity:0;transform:scale(1.12)}}
+.hero{padding:132px 0 56px}
+.hg{display:grid;grid-template-columns:1.08fr 1fr;gap:48px;align-items:center}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:var(--glass);border:1px solid var(--line);font-size:14px;color:var(--mute)}
+.chip b{color:var(--acc);font-weight:600}
+.rot{display:inline-block;color:var(--acc);min-width:4ch;transition:opacity .35s,transform .35s}
+.rot.out{opacity:0;transform:translateY(-14px)}
+.lead{font-size:19px;max-width:560px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 22px}
+.ok{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:15px;color:var(--mute)}
+.ok span{display:flex;align-items:center;gap:7px}.ok .ic{width:18px;height:18px;color:var(--acc)}
+.frame{position:relative;border-radius:28px;padding:10px;background:var(--glass);border:1px solid var(--line);box-shadow:0 40px 90px rgba(0,0,0,.35)}
+.frame video,.frame img{display:block;width:100%;aspect-ratio:16/11;object-fit:cover;border-radius:20px;background:#333645}
+.card{position:absolute;left:-28px;bottom:-30px;width:min(330px,86%);padding:18px 18px 14px;border-radius:20px;background:var(--panel);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);box-shadow:0 24px 60px rgba(0,0,0,.3)}
+.card .t{display:flex;justify-content:space-between;align-items:center;font:700 14px Manrope;margin-bottom:10px;color:var(--head)}
+.card .t em{font-style:normal;color:var(--acc);font-weight:600;font-size:13px}
+.st{list-style:none;margin:0;padding:0;font-size:14px}
+.st li{display:flex;align-items:center;gap:10px;padding:5px 0;color:var(--mute);opacity:.55;transition:.4s}
+.st li i{display:grid;place-items:center;width:20px;height:20px;border-radius:50%;border:1.5px solid var(--mute);flex:none;transition:.4s}
+.st li i svg{width:12px;height:12px;opacity:0;transition:.3s}
+.st li.d{opacity:1;color:var(--ink)}.st li.d i{background:var(--btn);border-color:var(--btn);color:var(--btnInk)}.st li.d i svg{opacity:1}
+.st li.n{opacity:1;color:var(--head)}.st li.n i{border-color:var(--btn);box-shadow:0 0 0 4px var(--btnSh)}
+.bar{height:3px;border-radius:3px;background:var(--line);margin-top:10px;overflow:hidden}.bar b{display:block;height:100%;width:0;background:var(--btn)}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:72px;border:1px solid var(--line);border-radius:22px;background:var(--glass);overflow:hidden}
+.facts div{padding:22px 24px;border-left:1px solid var(--line)}.facts div:first-child{border:0}
+.facts b{display:block;font:800 clamp(24px,2.6vw,34px)/1.1 Manrope;color:var(--head)}
+.facts span{font-size:14px;color:var(--mute)}
+.brands{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 34px;margin-top:22px}
+.brands span{font:800 clamp(22px,3vw,38px) Manrope;color:var(--mute);opacity:.35;transition:opacity .5s,color .5s}
+.brands span.on{opacity:1;color:var(--acc)}
+.center{text-align:center}.sub{max-width:640px;margin:0 auto}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.ph{border-radius:24px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 70px rgba(0,0,0,.3)}
+.ph img{display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.list{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:4px}
+.list li{display:flex;gap:16px;padding:14px 0;border-top:1px solid var(--line)}
+.list li:first-child{border:0}
+.list .ic{color:var(--acc);margin-top:3px}
+.list p{margin:0;font-size:15.5px}
+.sv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:34px}
+.sv div{padding:26px;border-radius:20px;background:var(--glass);border:1px solid var(--line);transition:background .3s,border-color .3s}
+.sv div:hover{background:var(--glass2);border-color:var(--acc)}
+.sv .ic{width:28px;height:28px;color:var(--acc);margin-bottom:14px}
+.sv p{margin:0;font-size:15.5px}
+.wide{margin-top:34px;border-radius:24px;overflow:hidden;position:relative;border:1px solid var(--line)}
+.wide img{display:block;width:100%;aspect-ratio:21/8;object-fit:cover}
+.wide .ov{position:absolute;inset:auto 0 0 0;padding:22px 28px;background:var(--ovl);display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between}
+.wide .ov p{margin:0;color:var(--ink);max-width:640px}
+.priv{border-radius:28px;padding:clamp(24px,4vw,48px);background:var(--glass);border:1px solid var(--acc)}
+.q{font:700 clamp(24px,3vw,36px)/1.3 Manrope;color:var(--head);margin:0 0 20px;text-wrap:balance}
+.who{display:flex;align-items:center;gap:12px;color:var(--mute);font-size:15px}.who b{color:var(--head);display:block}
+.cg{display:grid;grid-template-columns:1fr 1.1fr;gap:32px;align-items:start}
+.big{font:800 clamp(30px,4vw,48px)/1.1 Manrope;text-decoration:none;display:block;margin:6px 0 18px;color:var(--head)}
+.ci{display:grid;gap:14px;margin-top:10px}
+.ci div{display:flex;gap:12px;color:var(--mute);font-size:16px}.ci .ic{color:var(--acc)}
+form{padding:28px;border-radius:24px;background:var(--panel);border:1px solid var(--line);display:grid;gap:14px}
+.seg{display:grid;grid-template-columns:1fr 1fr;padding:4px;border-radius:14px;background:var(--glass2);border:1px solid var(--line)}
+.seg button{min-height:44px;border:0;border-radius:11px;background:transparent;color:var(--mute);font:600 15px Onest;cursor:pointer}
+.seg button.on{background:var(--btn);color:var(--btnInk)}
+label{display:grid;gap:6px;font-size:14px;color:var(--mute)}
+input,textarea{font:16px Onest;color:var(--ink);background:var(--glass);border:1px solid var(--line);border-radius:12px;padding:13px 14px;outline:none}
+input:focus,textarea:focus{border-color:var(--acc);box-shadow:0 0 0 3px var(--btnSh)}
+textarea{min-height:92px;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.msg{display:none;padding:14px;border-radius:12px;background:var(--glass2);border:1px solid var(--acc);font-size:15px}
+.msg.on{display:block}
+.dots{opacity:.6}
+.ft{padding:70px 0 120px;border-top:1px solid var(--line)}
+.ft .lgbig{display:flex;align-items:center;gap:clamp(14px,2vw,28px);margin:0 0 26px}
+.ft .lgbig svg{width:clamp(56px,9vw,120px);height:auto;flex:none}
+.ft .nm{font:700 clamp(30px,6.4vw,92px)/.95 Onest;letter-spacing:-.01em;text-transform:uppercase;color:var(--word);margin:0}
+.ft p{font-size:14px;margin:0 0 6px}
+.mb{display:none}
+.pal{position:fixed;left:16px;bottom:16px;z-index:70;display:flex;align-items:center;gap:6px;padding:6px 6px 6px 14px;border-radius:999px;background:var(--panel);border:1px solid var(--line);box-shadow:0 10px 30px rgba(0,0,0,.25);font-size:13px;color:var(--mute)}
+.pal button{width:40px;height:40px;border-radius:50%;border:2px solid transparent;cursor:pointer;font:700 14px Manrope;color:#fff;display:grid;place-items:center}
+.pal button.on{border-color:var(--acc);box-shadow:0 0 0 3px var(--btnSh)}
+.pal .nm2{min-width:9.5em;color:var(--head);font-weight:600}
+@media(max-width:1200px){.nav{display:none}.tel{margin-left:auto}}
+@media(max-width:1020px){.hg,.split,.cg{grid-template-columns:1fr}.card{left:12px;bottom:-24px}.sv{grid-template-columns:1fr 1fr}.facts{grid-template-columns:1fr 1fr}.facts div:nth-child(3){border-left:0}.facts div:nth-child(n+3){border-top:1px solid var(--line)}.rev{order:-1}}
+@media(max-width:640px){body{font-size:16px}.logo svg.lg{width:36px;height:36px}.logo .wm{font-size:12.5px}.logo .wm small{display:none}.tel{font-size:15px}.tel .ic{display:none}.card{position:static;width:100%;margin-top:10px}.wide .ov{position:static}.hd .btn{display:none}.hero{padding-top:104px}.sv{grid-template-columns:1fr}.two{grid-template-columns:1fr}.wide img{aspect-ratio:4/3}
+ .mb{display:grid;grid-template-columns:1fr 1.3fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--hdr);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line)}
+ .mb .btn{min-height:50px;padding:0 10px;font-size:15px}
+ .pal{left:50%;transform:translateX(-50%);bottom:84px;padding:5px 5px 5px 12px}.pal .nm2{display:none}.pal button{width:36px;height:36px}}
+</style>
+</head>
+<body data-v="1">
+<header class="hd"><div class="wrap">
+ <a class="logo" href="#top" aria-label="Офисные Технологии"><svg class="lg" viewBox="0 0 100 100" aria-hidden="true"><defs><mask id="m1"><rect width="100" height="100" fill="#fff"/><rect x="45" y="0" width="10" height="18" fill="#000"/><rect x="0" y="40" width="100" height="20" fill="#000"/><rect x="38" y="50" width="24" height="50" fill="#000"/></mask></defs><circle class="r" cx="50" cy="50" r="42" fill="none" style="fill:none;stroke:var(--ring);stroke-width:15" mask="url(#m1)"/><rect class="t" x="4" y="44" width="92" height="12"/><rect class="t" x="44" y="44" width="12" height="54"/></svg><span class="wm">Офисные технологии<small>ремонт принтеров и МФУ</small></span></a>
+ <nav class="nav"><a href="#how">Как работаем</a><a href="#b2b">Предприятиям</a><a href="#home">Частным клиентам</a><a href="#call">Контакты</a></nav>
+ <a class="tel" href="tel:+74959799229"><svg data-lucide="phone" class="ic"></svg>+7 (495) 979-92-29</a>
+ <a class="btn w sm" href="#call">Вызвать мастера</a>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+ <div class="hg">
+  <div>
+   <span class="chip"><svg data-lucide="shield-check" class="ic" style="width:16px;height:16px;color:var(--acc)"></svg>Ремонт принтеров и МФУ <b>с 2010 года</b></span>
+   <h1>Ваш <span class="rot" id="rot">Kyocera</span> снова печатает. Без ошибок.</h1>
+   <p class="lead">Чиним принтеры и МФУ любой сложности: в вашем офисе или в нашем сервисном центре. На каждый ремонт составляем техническое заключение и даём гарантию.</p>
+   <div class="cta">
+    <a class="btn w pulse" href="tel:+74959799229"><svg data-lucide="phone-call" class="ic"></svg>Позвонить: +7 (495) 979-92-29</a>
+    <a class="btn g" href="#call"><svg data-lucide="wrench" class="ic"></svg>Вызвать мастера</a>
+   </div>
+   <div class="ok"><span><svg data-lucide="check" class="ic"></svg>Запчасти на складе</span><span><svg data-lucide="check" class="ic"></svg>Выезд к вам</span><span><svg data-lucide="check" class="ic"></svg>Договор для юрлиц</span></div>
+  </div>
+  <div class="frame">
+   <video id="hv" src="img/hero.mp4" poster="img/hero.jpg" autoplay muted loop playsinline></video>
+   <div class="card">
+    <div class="t">Вызов мастера <em id="cb">Kyocera</em></div>
+    <ul class="st" id="st"></ul>
+    <div class="bar"><b id="bar"></b></div>
+   </div>
+  </div>
+ </div>
+ <div class="facts">
+  <div><b>С 2010</b><span>года чиним офисную технику</span></div>
+  <div><b>1000+</b><span>единиц техники отремонтировали</span></div>
+  <div><b>ТПП РФ</b><span>состоим в Торгово-промышленной палате</span></div>
+  <div><b>Гарантия</b><span>на каждый ремонт</span></div>
+ </div>
+</div></section>
+
+<section class="band" style="padding-top:30px"><div class="wrap center">
+ <h2>Чиним все основные марки</h2>
+ <p class="sub">Принтеры, МФУ, копировальные аппараты. От настольного принтера до рабочей станции.</p>
+ <div class="brands" id="brands"></div>
+ <p style="margin-top:18px">и многие другие. Не нашли свою марку? Позвоните, скажем сразу.</p>
+</div></section>
+
+<section class="band" id="how"><div class="wrap split">
+ <div class="ph"><img src="img/tools.jpg" alt="Инструменты и запчасти для ремонта принтеров, разложенные ровными рядами"></div>
+ <div>
+  <h2>Как в аптеке: чисто, точно, по порядку</h2>
+  <p>Мы не гадаем и не меняем всё подряд. Находим причину, чиним ровно то, что сломано, и показываем, что сделали.</p>
+  <ul class="list">
+   <li><svg data-lucide="file-check-2" class="ic"></svg><div><h3>Техническое заключение</h3><p>На каждый ремонт: что было, что сделали, что заменили.</p></div></li>
+   <li><svg data-lucide="cpu" class="ic"></svg><div><h3>Запчасти на складе</h3><p>Вплоть до плат, микросхем и лазеров. Ремонт не ждёт поставки.</p></div></li>
+   <li><svg data-lucide="clipboard-list" class="ic"></svg><div><h3>Рекомендации по эксплуатации</h3><p>Подскажем, как работать с техникой, чтобы она не ломалась снова.</p></div></li>
+   <li><svg data-lucide="badge-check" class="ic"></svg><div><h3>Гарантия на ремонт</h3><p>Отвечаем за работу. Если что, приедем и разберёмся.</p></div></li>
+  </ul>
+ </div>
+</div></section>
+
+<section class="band" id="b2b"><div class="wrap">
+ <div style="max-width:780px">
+  <h2>Для заводов, фабрик и компаний</h2>
+  <p>Берём на себя весь парк печатной техники. Один договор, один ответственный, никаких простоев из-за принтера.</p>
+ </div>
+ <div class="sv" id="sv"></div>
+ <div class="wide"><img src="img/b2b.jpg" alt="Ряд офисных МФУ на предприятии, инженер проверяет аппарат">
+  <div class="ov"><p>Выезжаем на север, северо-запад и северо-восток Московской области. Офис и сервис в Дмитрове.</p><a class="btn w" href="#call" data-t="b2b"><svg data-lucide="file-signature" class="ic"></svg>Обсудить договор</a></div>
+ </div>
+</div></section>
+
+<section class="band" id="diag"><div class="wrap split">
+ <div>
+  <h2>Сначала диагностика. Потом ремонт.</h2>
+  <p>Наши инженеры чинят на любом узле: механика, электроника, лазерный блок, плата управления. Ремонт занимает минимальное время, потому что запчасти на самые разные модели уже есть.</p>
+  <ul class="list">
+   <li><svg data-lucide="scan-search" class="ic"></svg><div><h3>Находим точную причину</h3><p>Проверяем узел за узлом, а не меняем детали наугад.</p></div></li>
+   <li><svg data-lucide="building-2" class="ic"></svg><div><h3>В офисе или в сервисе</h3><p>Где удобнее вам: мастер приедет или заберём аппарат.</p></div></li>
+   <li><svg data-lucide="printer-check" class="ic"></svg><div><h3>Тестовая печать</h3><p>Отдаём аппарат, только когда он печатает как надо.</p></div></li>
+  </ul>
+ </div>
+ <div class="ph rev"><img src="img/diag.jpg" alt="Инженер проверяет плату принтера мультиметром"></div>
+</div></section>
+
+<section class="band" id="home"><div class="wrap">
+ <div class="priv split">
+  <div class="ph"><img src="img/home.jpg" alt="Домашний принтер на рабочем столе"></div>
+  <div>
+   <span class="chip"><svg data-lucide="house" class="ic" style="width:16px;height:16px;color:var(--acc)"></svg>Частным клиентам</span>
+   <h2 style="margin-top:16px">Сломался домашний принтер?</h2>
+   <p>Чиним и домашнюю технику, с тем же вниманием, что и для заводов. Позвоните: консультация бесплатная, скажем, что можно сделать и как удобнее.</p>
+   <div class="cta" style="margin-bottom:0"><a class="btn w" href="tel:+74959799229"><svg data-lucide="phone" class="ic"></svg>+7 (495) 979-92-29</a><a class="btn g" href="#call" data-t="home">Оставить заявку</a></div>
+  </div>
+ </div>
+</div></section>
+
+<section class="band"><div class="wrap split">
+ <div>
+  <p class="q">«Мы не планируем зарабатывать на клиентах, а стараемся найти долгосрочные отношения, доверие и положительные отзывы о нашей работе.»</p>
+  <div class="who"><svg data-lucide="user-round" class="ic" style="color:var(--acc)"></svg><div><b>Денис Горюнов</b>генеральный директор</div></div>
+ </div>
+ <div class="ph"><img src="img/test.jpg" alt="Тестовая страница выходит из принтера после ремонта"></div>
+</div></section>
+
+<section class="band" id="call"><div class="wrap cg">
+ <div>
+  <h2>Вызвать мастера</h2>
+  <p>Быстрее всего по телефону:</p>
+  <a class="big" href="tel:+74959799229">+7 (495) 979-92-29</a>
+  <div class="ci">
+   <div><svg data-lucide="mail" class="ic"></svg><a href="mailto:info@office-technology.ru">info@office-technology.ru</a></div>
+   <div><svg data-lucide="map-pin" class="ic"></svg>141800, Московская обл., г. Дмитров, ул. Профессиональная, д. 130, оф. 30</div>
+   <div><svg data-lucide="clock" class="ic"></svg><span>Часы работы: <span class="dots">··· – ···</span></span></div>
+   <div><svg data-lucide="truck" class="ic"></svg>Бесплатная курьерская служба</div>
+  </div>
+ </div>
+ <form id="f" novalidate>
+  <div class="seg" role="tablist"><button type="button" class="on" data-k="b2b">Компания</button><button type="button" data-k="home">Частное лицо</button></div>
+  <div class="two"><label><span id="nl">Компания</span><input id="fn" autocomplete="organization"></label><label>Телефон<input id="fp" type="tel" autocomplete="tel" inputmode="tel" required></label></div>
+  <label>Аппарат: марка и модель<input id="fm" placeholder="Например, Kyocera ECOSYS"></label>
+  <label>Что случилось<textarea id="fd" placeholder="Мнёт бумагу, полосы, ошибка на экране…"></textarea></label>
+  <button class="btn w" type="submit"><svg data-lucide="send" class="ic"></svg>Отправить заявку</button>
+  <div class="msg" id="msg"></div>
+ </form>
+</div></section>
+</main>
+
+<footer class="ft"><div class="wrap">
+ <div class="lgbig"><svg class="lg" viewBox="0 0 100 100" aria-hidden="true"><defs><mask id="m2"><rect width="100" height="100" fill="#fff"/><rect x="45" y="0" width="10" height="18" fill="#000"/><rect x="0" y="40" width="100" height="20" fill="#000"/><rect x="38" y="50" width="24" height="50" fill="#000"/></mask></defs><circle class="r" cx="50" cy="50" r="42" fill="none" style="fill:none;stroke:var(--ring);stroke-width:15" mask="url(#m2)"/><rect class="t" x="4" y="44" width="92" height="12"/><rect class="t" x="44" y="44" width="12" height="54"/></svg><p class="nm">Офисные технологии</p></div>
+ <p>Ремонт принтеров и МФУ, заправка картриджей, обслуживание офисной техники для предприятий и частных клиентов.</p>
+ <p>ООО «Офисные Технологии» · ИНН <span class="dots">··········</span> · ОГРН <span class="dots">·············</span></p>
+ <p>141800, Московская обл., г. Дмитров, ул. Профессиональная, д. 130, оф. 30 · <a href="tel:+74959799229">+7 (495) 979-92-29</a></p>
+</div></footer>
+
+<div class="pal" id="pal"><span class="nm2" id="pn"></span></div>
+<div class="mb"><a class="btn g" href="tel:+74959799229"><svg data-lucide="phone" class="ic"></svg>Позвонить</a><a class="btn w" href="#call"><svg data-lucide="wrench" class="ic"></svg>Вызвать мастера</a></div>
+
+<script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+<script>{
+const B=['Kyocera','HP','Brother','Canon','Epson','Lexmark','Pantum','Xerox'];
+const S=[['Заявка принята','check'],['Мастер выехал','check'],['Диагностика узлов','check'],['Ремонт и замена детали','check'],['Тестовая печать','check'],['Техническое заключение','check']];
+const SV=[['file-signature','Договор на обслуживание','Плановое обслуживание всего парка: ежеквартально или по вашему графику.'],['car','Выездной ремонт','Инженер приезжает к вам и чинит на месте, без вывоза техники.'],['landmark','Субподряд по контрактам','Муниципальные и коммерческие контракты. Гарантируем конфиденциальность.'],['handshake','От лица вашей компании','Обслуживаем технику ваших клиентов под вашим именем.'],['droplets','Картриджи','Заправка и восстановление за 1–2 рабочих дня, срочно за несколько часов. Курьер бесплатно.'],['package-check','Подбор и поставка техники','Подберём под задачи, привезём, поможем списать старую.']];
+const $=id=>document.getElementById(id);
+$('brands').innerHTML=B.map(b=>`<span>${b}</span>`).join('');
+$('sv').innerHTML=SV.map(s=>`<div><svg data-lucide="${s[0]}" class="ic"></svg><h3>${s[1]}</h3><p>${s[2]}</p></div>`).join('');
+$('st').innerHTML=S.map(s=>`<li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M5 12l5 5L20 7"/></svg></i>${s[0]}</li>`).join('');
+if(window.lucide)lucide.createIcons();
+const bs=[...$('brands').children],lis=[...$('st').children],rot=$('rot'),cb=$('cb'),bar=$('bar');
+let bi=0,step=0;
+function brand(){rot.classList.add('out');setTimeout(()=>{rot.textContent=B[bi];cb.textContent=B[bi];rot.classList.remove('out')},350);bs.forEach((e,i)=>e.classList.toggle('on',i===bi))}
+function tick(){lis.forEach((l,i)=>{l.classList.toggle('d',i<step);l.classList.toggle('n',i===step)});bar.style.transition=step?'width .9s ease':'none';bar.style.width=(step/S.length*100)+'%';
+ step++;if(step>S.length){step=0;bi=(bi+1)%B.length;brand();setTimeout(tick,900)}else setTimeout(tick,step>S.length-1?2200:1100)}
+brand();tick();
+const v=$('hv');v.addEventListener('error',()=>{const i=new Image();i.src='img/hero.jpg';i.alt='Инженер ремонтирует МФУ';v.replaceWith(i)});
+const V=[['1','Графит и красный','#333645'],['2','Аптека: светлый','#eceef2'],['3','Ночной синий','#0a2462'],['4','Сталь','#3b4350'],['5','Чёрный премиум','#111215']];
+const pal=$('pal');V.forEach(v=>{const b=document.createElement('button');b.type='button';b.textContent=v[0];b.title=v[1];b.style.background=v[2];if(v[0]==='2')b.style.color='#333645';b.addEventListener('click',()=>{setV(v[0]);try{history.replaceState(null,'','#v'+v[0])}catch(e){location.hash='v'+v[0]}});pal.append(b)});
+function setV(n){document.body.dataset.v=n;[...pal.querySelectorAll('button')].forEach(b=>b.classList.toggle('on',b.textContent===n));$('pn').textContent='Вариант '+n+': '+V[n-1][1]}
+function fromHash(){const m=location.hash.match(/^#v([1-5])$/);setV(m?m[1]:'1')}
+fromHash();addEventListener('hashchange',fromHash);
+let kind='b2b';
+function setK(k){kind=k;document.querySelectorAll('.seg button').forEach(b=>b.classList.toggle('on',b.dataset.k===k));$('nl').textContent=k==='b2b'?'Компания':'Ваше имя';$('fn').autocomplete=k==='b2b'?'organization':'name'}
+document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',()=>setK(b.dataset.k)));
+document.querySelectorAll('[data-t]').forEach(a=>a.addEventListener('click',()=>setK(a.dataset.t)));
+$('f').addEventListener('submit',e=>{e.preventDefault();const m=$('msg'),p=$('fp').value.trim();
+ if(p.replace(/\D/g,'').length<10){m.textContent='Укажите телефон, чтобы мастер мог перезвонить.';m.classList.add('on');$('fp').focus();return}
+ const body=`${kind==='b2b'?'Компания':'Частное лицо'}: ${$('fn').value}\nТелефон: ${p}\nАппарат: ${$('fm').value}\nЧто случилось: ${$('fd').value}`;
+ const href='mailto:info@office-technology.ru?subject='+encodeURIComponent('Вызов мастера')+'&body='+encodeURIComponent(body);
+ m.innerHTML='';m.append('Заявка готова. Сейчас откроется почта, нажмите «Отправить». Если почта не открылась, позвоните: +7 (495) 979-92-29 или напишите на info@office-technology.ru.');m.classList.add('on');location.href=href});
+}</script>
+</body>
+</html>
